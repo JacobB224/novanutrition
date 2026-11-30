@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#00205b">
+  <title>NovaNutrition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="summary" id="summary">
+    <div class="summary-top">
+      <h1>NovaNutrition</h1>
+      <button type="button" class="goal-btn" id="goal-btn" aria-label="Change daily goal">
+        Goal <span id="goal-value">3,500</span> ✎
+      </button>
+      <form class="goal-form" id="goal-form" hidden>
+        <input id="goal-input" type="number" inputmode="numeric" min="500" max="10000" step="50" aria-label="Daily calorie goal">
+        <button type="submit">Save</button>
+      </form>
+    </div>
+    <div class="total-line">
+      <span class="total" id="total">0</span>
+      <span class="of">/ <span id="goal-of">3,500</span> cal</span>
+      <span class="remaining" id="remaining">3,500 left</span>
+    </div>
+    <div class="bar" role="progressbar" aria-label="Calories eaten today" aria-valuemin="0" id="bar">
+      <div class="bar-fill" id="bar-fill"></div>
+    </div>
+  </header>
+
+  <main>
+    <details class="my-day" id="my-day">
+      <summary>My day <span class="count" id="day-count">0 items</span></summary>
+      <p class="empty" id="day-empty">Tap any menu item below to add it.</p>
+      <ul class="day-list" id="day-list"></ul>
+      <button type="button" class="clear-btn" id="clear-btn" hidden>Clear today</button>
+    </details>
+
+    <p class="notice" id="notice" hidden></p>
+
+    <nav class="chips" id="hall-tabs" aria-label="Dining halls"></nav>
+    <nav class="chips chips-small" id="meal-tabs" aria-label="Meals"></nav>
+
+    <section id="menu" aria-live="polite">
+      <p class="empty">Loading today's menus…</p>
+    </section>
+
+    <footer class="foot" id="foot"></footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <template id="item-template">
+    <li>
+      <button type="button" class="item">
+        <span class="item-text">
+          <span class="item-name"></span>
+          <span class="item-serving"></span>
+        </span>
+        <span class="item-cal"></span>
+        <span class="item-add" aria-hidden="true">+</span>
+      </button>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

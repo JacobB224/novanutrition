@@ -1,0 +1,66 @@
+# Every morning: download today's menus, commit menu.json, and publish the site.
+# Also publishes the site whenever you push changes to main.
+name: Update menu and deploy
+
+on:
+  schedule:
+    # 10:30 UTC = 5:30 AM Eastern in winter, 6:30 AM Eastern in summer.
+    - cron: "30 10 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write # commit menu.json
+  pages: write    # publish to GitHub Pages
+  id-token: write # required by deploy-pages
+
+concurrency:
+  group: update-menu
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download today's menus
+        # On a plain code push, keep the existing menu.json if Nutrislice is down.
+        run: python scripts/fetch_menu.py || [ "${{ github.event_name }}" = "push" ]
+
+      - name: Commit menu.json if it changed
+        run: |
+          if git diff --quiet -- menu.json; then
+            echo "menu.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add menu.json
+          git commit -m "Update menu for $(TZ=America/New_York date +%Y-%m-%d)"
+          git pull --rebase
+          git push
+
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp index.html style.css app.js menu.json _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
