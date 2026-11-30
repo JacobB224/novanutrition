@@ -64,6 +64,15 @@
     return state.entries.find((e) => e.id === id);
   }
 
+  // How many servings of a menu row are on the plate (omelets count toward the row they came from).
+  function servingsOf(id) {
+    return state.entries
+      .filter((e) => e.id === id || e.sourceId === id)
+      .reduce((sum, e) => sum + e.servings, 0);
+  }
+
+  const calText = (n, estimated) => `${estimated ? "≈" : ""}${fmt(n)} cal`;
+
   let toastTimer = null;
   function toast(text) {
     const el = $("toast");
@@ -153,12 +162,12 @@
 
       const cal = document.createElement("span");
       cal.className = "plate-cal";
-      cal.textContent = entry.calories == null ? "— cal" : `${fmt(entryCalories(entry))} cal`;
+      cal.textContent = entry.calories == null ? "— cal" : calText(entryCalories(entry), entry.estimated);
 
       const meta = document.createElement("span");
       meta.className = "plate-meta";
-      const per = entry.calories == null ? "no calorie info" : `${fmt(entry.calories)} cal each`;
-      meta.textContent = [entry.hall, entry.meal, per].filter(Boolean).join(" · ");
+      const per = entry.calories == null ? "no calorie info" : `${calText(entry.calories, entry.estimated)} each`;
+      meta.textContent = [entry.detail, entry.hall, entry.meal, per].filter(Boolean).join(" · ");
 
       const stepper = document.createElement("span");
       stepper.className = "stepper";
@@ -332,6 +341,13 @@
       h2.textContent = station.station;
       const ul = document.createElement("ul");
 
+      const omeletStation = OMELET.test(station.station);
+      if (omeletStation) {
+        // Cabrini-style station: the toppings are listed as items, so offer a builder on top.
+        const id = `omelet-station|${hall.slug}|${meal.meal}`;
+        ul.append(builderRow(id, () => openOmelet(stationOmelet(station, id), hall.hall, meal.meal)));
+      }
+
       for (const item of station.items) {
         const li = template.content.firstElementChild.cloneNode(true);
         const btn = li.querySelector(".item");
@@ -344,13 +360,18 @@
         } else {
           cal.textContent = `${fmt(item.calories)} cal`;
         }
-        const entry = findEntry(item.id);
-        if (entry) {
+        const count = servingsOf(item.id);
+        if (count) {
           btn.classList.add("added");
-          li.querySelector(".item-add").textContent = `×${fmtServings(entry.servings)}`;
+          li.querySelector(".item-add").textContent = `×${fmtServings(count)}`;
         }
         btn.setAttribute("aria-label", `Add ${item.name}, ${cal.textContent}`);
-        btn.addEventListener("click", () => addItem(item, hall.hall, meal.meal));
+        if (!omeletStation && OMELET.test(item.name)) {
+          // A single "omelet" item (most halls): pick toppings before adding.
+          btn.addEventListener("click", () => openOmelet(itemOmelet(item), hall.hall, meal.meal));
+        } else {
+          btn.addEventListener("click", () => addItem(item, hall.hall, meal.meal));
+        }
         ul.append(li);
       }
 
@@ -358,6 +379,196 @@
       section.append(wrap);
     }
   }
+
+  // ---------- Omelet builder ----------
+
+  const OMELET = /omelet|omelette/i;
+  const EGG = /\begg/i;
+
+  // My calorie estimates per ounce. Used when Nutrislice has no number, or one that
+  // is less than half or more than double this (e.g. cheddar listed at 14 cal/oz).
+  // First matching pattern wins.
+  const PER_OZ_ESTIMATES = [
+    [/turkey bacon|canadian bacon/i, 45],
+    [/bacon/i, 140],
+    [/pepper jack/i, 106],
+    [/cheddar/i, 114],
+    [/american/i, 105],
+    [/swiss/i, 108],
+    [/just egg/i, 45],
+    [/egg white/i, 15],
+    [/\begg/i, 40],
+    [/ham\b/i, 35],
+    [/sausage/i, 85],
+    [/pepper/i, 9],
+    [/broccoli/i, 10],
+    [/onion/i, 11],
+    [/mushroom/i, 6],
+    [/tomato/i, 5],
+    [/spinach/i, 7],
+  ];
+
+  // Toppings offered at halls that list only one "omelet" item (all my estimates, 1 oz each).
+  const STANDARD_TOPPINGS = [
+    { name: "Bacon", calories: 140, serving: "1 oz" },
+    { name: "Peppers", calories: 9, serving: "1 oz" },
+    { name: "Onions", calories: 11, serving: "1 oz" },
+    { name: "Mushrooms", calories: 6, serving: "1 oz" },
+    { name: "Spinach", calories: 7, serving: "1 oz" },
+    { name: "Diced tomatoes", calories: 5, serving: "1 oz" },
+    { name: "American cheese", calories: 70, serving: "1 slice" },
+  ].map((t) => ({ ...t, estimated: true }));
+
+  function ounces(serving) {
+    const m = /^\s*([\d.]+)\s*(oz|ounces?)\b/i.exec(serving || "");
+    return m ? Number(m[1]) : null;
+  }
+
+  // Nutrislice's calories for an ingredient, or my estimate if theirs looks wrong.
+  function checked(item) {
+    const oz = ounces(item.serving);
+    const rule = PER_OZ_ESTIMATES.find(([re]) => re.test(item.name));
+    const base = { name: item.name, serving: item.serving, calories: item.calories, estimated: false };
+    if (!rule || !oz) return base;
+    const estimate = Math.round(rule[1] * oz);
+    const c = item.calories;
+    const looksWrong = c == null || c < estimate / 2 || c > estimate * 2;
+    return looksWrong ? { ...base, calories: estimate, estimated: true } : base;
+  }
+
+  function stationOmelet(station, sourceId) {
+    const parts = station.items.map(checked);
+    return {
+      sourceId,
+      bases: parts.filter((p) => EGG.test(p.name)),
+      toppings: parts.filter((p) => !EGG.test(p.name)),
+    };
+  }
+
+  function itemOmelet(item) {
+    return {
+      sourceId: item.id,
+      bases: [{ name: item.name, serving: item.serving, calories: item.calories, estimated: false }],
+      toppings: STANDARD_TOPPINGS,
+    };
+  }
+
+  function builderRow(id, onClick) {
+    const li = $("item-template").content.firstElementChild.cloneNode(true);
+    const btn = li.querySelector(".item");
+    btn.classList.add("builder");
+    li.querySelector(".item-name").textContent = "Build an omelet";
+    li.querySelector(".item-serving").textContent = "Pick your eggs and toppings";
+    li.querySelector(".item-cal").textContent = "";
+    const count = servingsOf(id);
+    if (count) {
+      btn.classList.add("added");
+      li.querySelector(".item-add").textContent = `×${count}`;
+    }
+    btn.addEventListener("click", onClick);
+    return li;
+  }
+
+  let omelet = null; // what the open builder is working on
+  const partOf = new WeakMap(); // checkbox/radio -> the ingredient it stands for
+
+  function optionRow(type, name, part, checkedByDefault) {
+    const label = document.createElement("label");
+    label.className = "option";
+    const input = document.createElement("input");
+    input.type = type;
+    input.name = name;
+    input.checked = checkedByDefault;
+    partOf.set(input, part);
+    const text = document.createElement("span");
+    text.className = "option-name";
+    text.textContent = part.name;
+    const serving = document.createElement("span");
+    serving.className = "option-serving";
+    serving.textContent = part.serving || "";
+    const cal = document.createElement("span");
+    cal.className = "option-cal";
+    cal.textContent = part.calories == null ? "— cal" : calText(part.calories, part.estimated);
+    label.append(input, text, serving, cal);
+    return label;
+  }
+
+  function fillFieldset(id, rows) {
+    const fs = $(id);
+    fs.querySelectorAll(".option").forEach((el) => el.remove());
+    fs.append(...rows);
+    fs.hidden = rows.length === 0;
+  }
+
+  function selectedParts() {
+    return [...$("omelet-sheet").querySelectorAll("input:checked")].map((i) => partOf.get(i));
+  }
+
+  function updateOmeletTotal() {
+    const parts = selectedParts();
+    const total = parts.reduce((sum, p) => sum + (p.calories || 0), 0);
+    const estimated = parts.some((p) => p.estimated);
+    $("omelet-add").textContent = `Add to plate · ${calText(total, estimated)}`;
+  }
+
+  function openOmelet(options, hall, meal) {
+    omelet = { ...options, hall, meal };
+    fillFieldset("omelet-bases", options.bases.map((b, i) => optionRow("radio", "base", b, i === 0)));
+    fillFieldset("omelet-toppings", options.toppings.map((t) => optionRow("checkbox", "topping", t, false)));
+    $("omelet-bases").querySelector("legend").textContent = options.bases.length > 1 ? "Eggs (pick one)" : "Base";
+    updateOmeletTotal();
+    $("omelet-sheet").querySelector(".sheet-body").scrollTop = 0;
+    $("omelet-sheet").hidden = false;
+    $("omelet-backdrop").hidden = false;
+    document.body.classList.add("sheet-open");
+  }
+
+  function closeOmelet() {
+    $("omelet-sheet").hidden = true;
+    $("omelet-backdrop").hidden = true;
+    document.body.classList.remove("sheet-open");
+    omelet = null;
+  }
+
+  function addOmelet() {
+    const base = $("omelet-bases").querySelector("input:checked");
+    const toppings = [...$("omelet-toppings").querySelectorAll("input:checked")].map((i) => partOf.get(i));
+    const parts = selectedParts();
+    const calories = parts.reduce((sum, p) => sum + (p.calories || 0), 0);
+    const baseName = base && omelet.bases.length > 1 ? partOf.get(base).name : null;
+    const detail = [baseName, toppings.length ? toppings.map((t) => t.name).join(", ") : "no toppings"]
+      .filter(Boolean)
+      .join(" + ");
+    // Same omelet again just adds a serving.
+    const id = `omelet|${omelet.sourceId}|${detail}`;
+    const existing = findEntry(id);
+    if (existing) {
+      existing.servings += 1;
+    } else {
+      state.entries.push({
+        id,
+        sourceId: omelet.sourceId,
+        name: "Omelet",
+        detail,
+        calories,
+        estimated: parts.some((p) => p.estimated),
+        hall: omelet.hall,
+        meal: omelet.meal,
+        servings: 1,
+      });
+    }
+    closeOmelet();
+    commit();
+    toast(`Added omelet (${calText(calories, parts.some((p) => p.estimated))})`);
+  }
+
+  $("omelet-sheet").addEventListener("change", updateOmeletTotal);
+  $("omelet-sheet").addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (omelet) addOmelet();
+  });
+  $("omelet-cancel").addEventListener("click", closeOmelet);
+  $("omelet-backdrop").addEventListener("click", closeOmelet);
 
   // ---------- Goal editing ----------
 
@@ -451,7 +662,10 @@
   $("plate-bar").addEventListener("click", () => setPlateOpen(!$("plate").classList.contains("open")));
   $("plate-backdrop").addEventListener("click", () => setPlateOpen(false));
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") setPlateOpen(false);
+    if (event.key === "Escape") {
+      setPlateOpen(false);
+      closeOmelet();
+    }
   });
 
   setupGoal();

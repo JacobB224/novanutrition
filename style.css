@@ -427,3 +427,104 @@ body.plate-open { overflow: hidden; } /* stop the menu scrolling behind the open
 .plate-bar.over .plate-total strong { color: #ffb3b3; }
 .plate-chev { font-size: 14px; transition: transform 0.2s; }
 .plate.open .plate-chev { transform: rotate(180deg); }
+
+/* ---------- Omelet builder (bottom sheet) ---------- */
+
+.item.builder .item-name { font-weight: 600; color: var(--navy); }
+@media (prefers-color-scheme: dark) {
+  .item.builder .item-name { color: var(--blue); }
+}
+
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  background: rgb(0 0 0 / 0.45);
+}
+body.sheet-open { overflow: hidden; }
+
+.sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  max-width: 640px;
+  max-height: 88vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -6px 24px rgb(0 0 0 / 0.25);
+  padding-bottom: env(safe-area-inset-bottom);
+  animation: sheet-up 0.22s ease;
+}
+@keyframes sheet-up {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 16px 8px;
+}
+.sheet-head h2 { margin: 0; font-size: 19px; }
+.sheet-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--chip);
+  font-size: 16px;
+}
+
+.sheet-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 16px 8px;
+}
+
+.sheet fieldset { border: 0; margin: 0 0 12px; padding: 0; }
+.sheet legend {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 8px 0 6px;
+  padding: 0;
+}
+
+.option {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "box name cal" "box serving cal";
+  align-items: center;
+  column-gap: 12px;
+  padding: 10px 4px;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.option:first-of-type { border-top: 0; }
+.option input { grid-area: box; width: 22px; height: 22px; margin: 0; accent-color: var(--navy); }
+.option-name { grid-area: name; }
+.option-serving { grid-area: serving; font-size: 13px; color: var(--muted); }
+.option-cal { grid-area: cal; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.sheet-note { font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
+
+.sheet-add {
+  margin: 8px 16px 12px;
+  padding: 14px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+}
+@media (prefers-color-scheme: dark) {
+  .sheet-add { background: var(--blue); color: var(--navy); }
+}

@@ -47,6 +47,25 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- Omelet builder: opens when you add an omelet -->
+  <div class="sheet-backdrop" id="omelet-backdrop" hidden></div>
+  <form class="sheet" id="omelet-sheet" hidden aria-labelledby="omelet-title">
+    <div class="sheet-head">
+      <h2 id="omelet-title">Build your omelet</h2>
+      <button type="button" class="sheet-close" id="omelet-cancel" aria-label="Cancel">✕</button>
+    </div>
+    <div class="sheet-body">
+      <fieldset id="omelet-bases">
+        <legend>Eggs</legend>
+      </fieldset>
+      <fieldset id="omelet-toppings">
+        <legend>Toppings</legend>
+      </fieldset>
+      <p class="sheet-note">≈ means the calories are an estimate, because Nutrislice had no number or one that looked wrong.</p>
+    </div>
+    <button type="submit" class="sheet-add" id="omelet-add">Add to plate</button>
+  </form>
+
   <!-- Plate bar: pinned to the bottom; tap to open the list of what you've eaten -->
   <div class="plate-backdrop" id="plate-backdrop"></div>
   <section class="plate" id="plate" aria-label="My plate">
