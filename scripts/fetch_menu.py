@@ -20,7 +20,10 @@ from zoneinfo import ZoneInfo
 
 API = "https://villanovauniversity.api.nutrislice.com/menu/api"
 CAMPUS_TZ = ZoneInfo("America/New_York")
-DEFAULT_OUT = Path(__file__).resolve().parent.parent / "menu.json"
+ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_OUT = ROOT / "menu.json"
+IMAGE_DIR = ROOT / "images"
+DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
 
 def get_json(url, tries=3):
@@ -37,6 +40,41 @@ def get_json(url, tries=3):
                 raise
             print(f"  retrying after error: {err}", file=sys.stderr)
             time.sleep(2 * attempt)
+
+
+def save_photo(school):
+    """Download the location's photo into images/ and return its relative path (or None).
+
+    The site loads photos from this repo, so phones never contact Nutrislice.
+    """
+    url = school.get("logo") or school.get("hero_image")
+    if not url:
+        return None
+    IMAGE_DIR.mkdir(exist_ok=True)
+    path = IMAGE_DIR / f"{school['slug']}.jpg"
+    request = urllib.request.Request(url, headers={"User-Agent": "NovaNutrition menu fetcher"})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = response.read()
+    except (urllib.error.URLError, TimeoutError) as err:
+        print(f"  photo skipped: {err}", file=sys.stderr)
+        return path.relative_to(ROOT).as_posix() if path.exists() else None
+    if not path.exists() or path.read_bytes() != data:
+        path.write_bytes(data)
+    return path.relative_to(ROOT).as_posix()
+
+
+def hours_for(school, day):
+    """Today's opening hours as {"open": "07:30", "close": "20:00"}, or None if closed all day."""
+    key = DAYS[day.weekday()]
+    if school.get("operating_status", "open") != "open" or not school.get(f"{key}_enabled", True):
+        return None
+    if school.get(f"{key}_is_24_hours"):
+        return {"open": "00:00", "close": "24:00"}
+    start, end = school.get(f"{key}_start"), school.get(f"{key}_end")
+    if not start or not end:
+        return None
+    return {"open": start[:5], "close": end[:5]}
 
 
 def parse_items(menu_items):
@@ -102,8 +140,16 @@ def fetch_day(day):
             stations = parse_items(today.get("menu_items", [])) if today else []
             if stations:
                 meals.append({"meal": menu_type["name"], "stations": stations})
-        if meals:
-            halls.append({"hall": school["name"], "slug": school["slug"], "meals": meals})
+        halls.append(
+            {
+                "hall": school["name"],
+                "slug": school["slug"],
+                "address": (school.get("address") or "").strip() or None,
+                "photo": save_photo(school),
+                "hours": hours_for(school, day),
+                "meals": meals,
+            }
+        )
     return halls
 
 
