@@ -41,7 +41,7 @@ button { font: inherit; color: inherit; }
 
 [hidden] { display: none !important; }
 
-/* ---------- Sticky calorie summary ---------- */
+/* ---------- Sticky top bar ---------- */
 
 .summary {
   position: sticky;
@@ -49,7 +49,7 @@ button { font: inherit; color: inherit; }
   z-index: 10;
   background: var(--navy);
   color: #fff;
-  padding: calc(10px + env(safe-area-inset-top)) 16px 12px;
+  padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
   box-shadow: 0 2px 10px rgb(0 0 0 / 0.2);
 }
 
@@ -108,38 +108,13 @@ h1 {
   font-weight: 600;
 }
 
-.total-line {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-  margin: 8px 0 6px;
-}
-.total { font-size: 32px; font-weight: 700; font-variant-numeric: tabular-nums; }
-.of { opacity: 0.8; }
-.remaining { margin-left: auto; font-size: 14px; opacity: 0.9; }
-.remaining.over { color: #ffb3b3; opacity: 1; font-weight: 600; }
-
-.bar {
-  height: 8px;
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.2);
-  overflow: hidden;
-}
-.bar-fill {
-  height: 100%;
-  width: 0;
-  background: var(--blue);
-  border-radius: inherit;
-  transition: width 0.25s ease;
-}
-.bar-fill.over { background: #ff7b7b; }
-
 /* ---------- Layout ---------- */
 
 main {
   max-width: 640px;
   margin: 0 auto;
-  padding: 12px 16px 40px;
+  /* leave room for the plate bar at the bottom */
+  padding: 12px 16px calc(110px + env(safe-area-inset-bottom));
 }
 
 .empty { color: var(--muted); text-align: center; margin: 16px 0; }
@@ -149,58 +124,6 @@ main {
   color: #6b4e00;
   border-radius: 10px;
   padding: 10px 12px;
-  font-size: 14px;
-}
-
-/* ---------- My day ---------- */
-
-.my-day {
-  background: var(--card);
-  border-radius: var(--radius);
-  padding: 4px 14px;
-  margin-bottom: 12px;
-  border: 1px solid var(--line);
-}
-.my-day summary {
-  padding: 10px 0;
-  font-weight: 600;
-  cursor: pointer;
-  list-style-position: inside;
-}
-.count { float: right; font-weight: 400; color: var(--muted); font-size: 14px; }
-
-.day-list { list-style: none; margin: 0; padding: 0; }
-.day-list li {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 4px 10px;
-  align-items: center;
-  padding: 10px 0;
-  border-top: 1px solid var(--line);
-}
-.day-name { font-weight: 500; }
-.day-meta { font-size: 13px; color: var(--muted); grid-column: 1; }
-.day-cal { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
-
-.stepper { display: flex; align-items: center; gap: 4px; grid-column: 2; justify-self: end; }
-.stepper button {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  background: var(--chip);
-  font-size: 20px;
-  line-height: 1;
-}
-.stepper .qty { min-width: 36px; text-align: center; font-variant-numeric: tabular-nums; }
-.stepper .remove { background: none; border: 0; color: var(--over); font-size: 18px; }
-
-.clear-btn {
-  display: block;
-  margin: 8px auto 12px;
-  background: none;
-  border: 0;
-  color: var(--over);
   font-size: 14px;
 }
 
@@ -361,8 +284,9 @@ main {
 
 .toast {
   position: fixed;
+  z-index: 40;
   left: 50%;
-  bottom: calc(20px + env(safe-area-inset-bottom));
+  bottom: calc(86px + env(safe-area-inset-bottom));
   transform: translate(-50%, 20px);
   max-width: calc(100% - 32px);
   background: var(--navy);
@@ -375,3 +299,131 @@ main {
   transition: opacity 0.2s, transform 0.2s;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- Plate bar (pinned to the bottom) ---------- */
+
+.plate {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--card);
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -4px 20px rgb(0 0 0 / 0.18);
+  overflow: hidden;
+}
+
+.plate-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  background: rgb(0 0 0 / 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+body.plate-open .plate-backdrop { opacity: 1; pointer-events: auto; }
+body.plate-open { overflow: hidden; } /* stop the menu scrolling behind the open plate */
+
+/* The list slides open above the bar. */
+.plate-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+}
+.plate.open .plate-panel {
+  max-height: 65vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.plate-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 16px 4px;
+}
+.plate-head h2 { font-size: 17px; margin: 0; }
+
+.clear-btn {
+  background: none;
+  border: 0;
+  color: var(--over);
+  font-size: 14px;
+  padding: 6px 0;
+}
+
+.plate-list { list-style: none; margin: 0; padding: 0 16px 8px; }
+.plate-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 10px;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.plate-list li:first-child { border-top: 0; }
+.plate-name { font-weight: 500; }
+.plate-cal { font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.plate-meta { font-size: 13px; color: var(--muted); }
+
+.stepper { display: flex; align-items: center; gap: 4px; justify-self: end; }
+.stepper button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--chip);
+  font-size: 20px;
+  line-height: 1;
+}
+.stepper .qty { min-width: 28px; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* The always-visible bar: total vs goal */
+.plate-bar {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0 0 env(safe-area-inset-bottom);
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.plate-progress {
+  display: block;
+  height: 5px;
+  background: rgb(255 255 255 / 0.18);
+}
+.bar-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--blue);
+  transition: width 0.25s ease;
+}
+.plate-bar.over .bar-fill { background: #ff7b7b; }
+
+.plate-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 62px;
+  padding: 0 18px;
+}
+.plate-label { font-size: 15px; font-weight: 600; }
+.plate-count { font-weight: 400; opacity: 0.8; }
+.plate-total {
+  margin-left: auto;
+  font-size: 15px;
+  opacity: 0.9;
+  font-variant-numeric: tabular-nums;
+}
+.plate-total strong { font-size: 22px; opacity: 1; }
+.plate-bar.over .plate-total strong { color: #ffb3b3; }
+.plate-chev { font-size: 14px; transition: transform 0.2s; }
+.plate.open .plate-chev { transform: rotate(180deg); }
