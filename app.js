@@ -41,6 +41,8 @@
   let menu = null;
   let selectedHall = null;
   let selectedMeal = null;
+  let wasHome = false;
+  let cameFromHome = false;
 
   // ---------- Helpers ----------
 
@@ -198,27 +200,14 @@
   }
 
   function currentHall() {
-    return menu.halls.find((h) => h.slug === selectedHall) || menu.halls[0];
+    return menu && menu.halls.find((h) => h.slug === selectedHall);
   }
 
   function renderTabs() {
-    const hallTabs = $("hall-tabs");
     const mealTabs = $("meal-tabs");
-    hallTabs.textContent = "";
     mealTabs.textContent = "";
-    if (!menu || menu.halls.length === 0) return;
-
     const hall = currentHall();
-    for (const h of menu.halls) {
-      hallTabs.append(
-        chip(h.hall, h === hall, () => {
-          selectedHall = h.slug;
-          selectedMeal = defaultMeal(h);
-          renderTabs();
-          renderMenu();
-        })
-      );
-    }
+    if (!hall) return;
     for (const m of hall.meals) {
       mealTabs.append(
         chip(m.meal, m.meal === selectedMeal, () => {
@@ -230,17 +219,103 @@
     }
   }
 
-  function renderMenu() {
-    const section = $("menu");
-    if (!menu) return;
-    section.textContent = "";
+  // ---------- Home page: hall cards ----------
 
-    if (menu.halls.length === 0) {
-      section.innerHTML = '<p class="empty">No menus are posted for today.</p>';
+  // Current time on campus as "HH:MM", so open/closed is right from any time zone.
+  function campusTime() {
+    return new Intl.DateTimeFormat("en-GB", {
+      timeZone: "America/New_York",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    }).format(new Date());
+  }
+
+  function prettyTime(hhmm) {
+    let [h, m] = hhmm.split(":").map(Number);
+    if (h === 24) h = 0;
+    const suffix = h < 12 ? "AM" : "PM";
+    const h12 = h % 12 || 12;
+    return m ? `${h12}:${String(m).padStart(2, "0")} ${suffix}` : `${h12} ${suffix}`;
+  }
+
+  function hallStatus(hall) {
+    if (!hall.meals.length) return { text: "No menu today", cls: "closed" };
+    if (!hall.hours || menu.date !== todayKey()) return { text: hall.meals.map((m) => m.meal).join(" · "), cls: "" };
+    const now = campusTime();
+    const { open, close } = hall.hours;
+    if (now >= open && now < close) return { text: `Open now · until ${prettyTime(close)}`, cls: "open" };
+    if (now < open) return { text: `Closed · opens ${prettyTime(open)}`, cls: "closed" };
+    return { text: "Closed for today", cls: "closed" };
+  }
+
+  function renderHome() {
+    const list = $("hall-cards");
+    list.textContent = "";
+    if (!menu.halls.length) {
+      list.innerHTML = '<li class="empty">No menus are posted for today.</li>';
       return;
     }
+    const template = $("card-template");
+    // Halls with a menu today first, keeping Nutrislice's order otherwise.
+    const halls = [...menu.halls].sort((a, b) => (b.meals.length > 0) - (a.meals.length > 0));
+    for (const hall of halls) {
+      const li = template.content.firstElementChild.cloneNode(true);
+      const card = li.querySelector(".hall-card");
+      card.href = `#${hall.slug}`;
+      if (!hall.meals.length) card.classList.add("no-menu");
+      const photo = li.querySelector(".hall-photo");
+      if (hall.photo) photo.style.backgroundImage = `url("${hall.photo}")`;
+      li.querySelector(".hall-name").textContent = hall.hall;
+      li.querySelector(".hall-address").textContent = hall.address || "";
+      const status = hallStatus(hall);
+      const pill = li.querySelector(".hall-status");
+      pill.textContent = status.text;
+      if (status.cls) pill.classList.add(status.cls);
+      list.append(li);
+    }
+  }
 
+  function greeting() {
+    const h = new Date().getHours();
+    return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+  }
+
+  // ---------- Switching between home and a hall ----------
+
+  function route() {
+    if (!menu) return;
+    const slug = decodeURIComponent(location.hash.slice(1));
+    const hall = menu.halls.find((h) => h.slug === slug && h.meals.length);
+    const onHome = !hall;
+
+    $("home-view").hidden = !onHome;
+    $("hall-view").hidden = onHome;
+    $("back-btn").hidden = onHome;
+    $("title").textContent = onHome ? "NovaNutrition" : hall.hall;
+
+    cameFromHome = !onHome && wasHome;
+    wasHome = onHome;
+
+    if (onHome) {
+      selectedHall = null;
+      $("greeting").textContent = greeting();
+      renderHome();
+    } else if (selectedHall !== hall.slug) {
+      selectedHall = hall.slug;
+      selectedMeal = defaultMeal(hall);
+      renderTabs();
+      renderMenu();
+      window.scrollTo(0, 0);
+    }
+  }
+
+  function renderMenu() {
+    const section = $("menu");
     const hall = currentHall();
+    if (!hall) return;
+    section.textContent = "";
+
     const meal = hall.meals.find((m) => m.meal === selectedMeal) || hall.meals[0];
     const template = $("item-template");
 
@@ -330,7 +405,7 @@
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       menu = await response.json();
     } catch (err) {
-      $("menu").innerHTML = '<p class="empty">Couldn\'t load the menu. Check your connection and refresh.</p>';
+      $("hall-cards").innerHTML = '<li class="empty">Couldn\'t load the menu. Check your connection and refresh.</li>';
       return;
     }
 
@@ -338,19 +413,21 @@
       showNotice(`These menus are for ${menu.date}. Today's menus haven't been downloaded yet.`);
     }
 
-    if (menu.halls.length) {
-      selectedHall = menu.halls[0].slug;
-      selectedMeal = defaultMeal(menu.halls[0]);
-    }
-
     const updated = menu.generated_at ? new Date(menu.generated_at).toLocaleString() : "unknown";
     $("foot").innerHTML =
       'Menus from <a href="https://villanovauniversity.nutrislice.com/" rel="noopener">Villanova Nutrislice</a>. ' +
       "Updated " + updated + ".";
 
-    renderTabs();
-    renderMenu();
+    route();
   }
+
+  window.addEventListener("hashchange", route);
+  $("back-btn").addEventListener("click", () => {
+    // If we got here from the home page, go back in history so the phone's back
+    // gesture and this button agree; otherwise (opened a hall link directly) go home.
+    if (cameFromHome) history.back();
+    else location.hash = "";
+  });
 
   // If the page stays open past midnight, start a fresh day when it comes back.
   document.addEventListener("visibilitychange", () => {

@@ -60,7 +60,26 @@ button { font: inherit; color: inherit; }
   gap: 8px;
 }
 
-h1 { font-size: 18px; margin: 0; letter-spacing: 0.02em; }
+h1 {
+  font-size: 18px;
+  margin: 0;
+  letter-spacing: 0.02em;
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.back-btn {
+  flex: none;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 16px;
+  padding: 6px 8px 6px 0;
+  font-weight: 600;
+}
 
 .goal-btn {
   background: rgb(255 255 255 / 0.14);
@@ -266,6 +285,74 @@ main {
   font-weight: 600;
 }
 .item.added .item-add { background: var(--good); color: #fff; font-size: 13px; }
+
+/* ---------- Home page ---------- */
+
+.welcome { margin: 8px 4px 14px; }
+.welcome-hi { font-size: 24px; font-weight: 700; margin: 0; }
+.welcome-sub { margin: 2px 0 0; color: var(--muted); }
+
+.hall-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+@media (min-width: 600px) {
+  .hall-cards { grid-template-columns: 1fr 1fr; }
+}
+
+.hall-card {
+  position: relative;
+  display: block;
+  height: 170px;
+  border-radius: 18px;
+  overflow: hidden;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, var(--navy), #2a4d8f);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.15);
+  -webkit-tap-highlight-color: transparent;
+}
+.hall-card:active { transform: scale(0.985); }
+.hall-card.no-menu { pointer-events: none; opacity: 0.6; }
+
+.hall-photo {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+/* Darken the photo so white text is readable on any picture. */
+.hall-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.55) 0%, rgb(0 0 0 / 0.15) 55%, rgb(0 0 0 / 0.55) 100%);
+}
+
+.hall-info {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px;
+}
+.hall-name { font-size: 22px; font-weight: 800; line-height: 1.15; text-shadow: 0 1px 4px rgb(0 0 0 / 0.4); }
+.hall-address { font-size: 14px; opacity: 0.95; margin-top: 2px; text-shadow: 0 1px 3px rgb(0 0 0 / 0.5); }
+.hall-status {
+  margin-top: auto;
+  align-self: flex-start;
+  background: rgb(255 255 255 / 0.9);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+.hall-status.open { background: #6ee07f; color: #0b3d16; }
+.hall-status.closed { background: rgb(255 255 255 / 0.85); color: #444; }
 
 .foot { margin-top: 24px; font-size: 12px; color: var(--muted); text-align: center; }
 .foot a { color: inherit; }

@@ -10,7 +10,8 @@
 <body>
   <header class="summary" id="summary">
     <div class="summary-top">
-      <h1>NovaNutrition</h1>
+      <button type="button" class="back-btn" id="back-btn" hidden aria-label="Back to all dining halls">‹ Halls</button>
+      <h1 id="title">NovaNutrition</h1>
       <button type="button" class="goal-btn" id="goal-btn" aria-label="Change daily goal">
         Goal <span id="goal-value">3,500</span> ✎
       </button>
@@ -32,18 +33,28 @@
   <main>
     <details class="my-day" id="my-day">
       <summary>My day <span class="count" id="day-count">0 items</span></summary>
-      <p class="empty" id="day-empty">Tap any menu item below to add it.</p>
+      <p class="empty" id="day-empty">Tap any menu item to add it.</p>
       <ul class="day-list" id="day-list"></ul>
       <button type="button" class="clear-btn" id="clear-btn" hidden>Clear today</button>
     </details>
 
     <p class="notice" id="notice" hidden></p>
 
-    <nav class="chips" id="hall-tabs" aria-label="Dining halls"></nav>
-    <nav class="chips chips-small" id="meal-tabs" aria-label="Meals"></nav>
+    <!-- Home: one card per dining hall -->
+    <section id="home-view">
+      <div class="welcome">
+        <p class="welcome-hi" id="greeting">Welcome</p>
+        <p class="welcome-sub">Pick a dining hall to see today's menu.</p>
+      </div>
+      <ul class="hall-cards" id="hall-cards">
+        <li class="empty">Loading today's menus…</li>
+      </ul>
+    </section>
 
-    <section id="menu" aria-live="polite">
-      <p class="empty">Loading today's menus…</p>
+    <!-- One hall's menu -->
+    <section id="hall-view" hidden>
+      <nav class="chips chips-small" id="meal-tabs" aria-label="Meals"></nav>
+      <div id="menu" aria-live="polite"></div>
     </section>
 
     <footer class="foot" id="foot"></footer>
@@ -61,6 +72,19 @@
         <span class="item-cal"></span>
         <span class="item-add" aria-hidden="true">+</span>
       </button>
+    </li>
+  </template>
+
+  <template id="card-template">
+    <li>
+      <a class="hall-card">
+        <span class="hall-photo"></span>
+        <span class="hall-info">
+          <span class="hall-name"></span>
+          <span class="hall-address"></span>
+          <span class="hall-status"></span>
+        </span>
+      </a>
     </li>
   </template>
 
