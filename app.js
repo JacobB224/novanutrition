@@ -6,7 +6,7 @@
 
   const STORAGE_KEY = "novanutrition-v1";
   const DEFAULT_GOAL = 3500;
-  const STEP = 0.5; // servings change in half-serving steps
+  const STEP = 1; // servings change in whole steps
 
   // ---------- Saved state (goal + today's log) ----------
 
@@ -26,6 +26,8 @@
     const goal = Number(saved.goal) > 0 ? Number(saved.goal) : DEFAULT_GOAL;
     // A new day starts with an empty log.
     const entries = saved.date === todayKey() && Array.isArray(saved.entries) ? saved.entries : [];
+    // Older versions allowed half servings; round those to whole ones.
+    for (const e of entries) e.servings = Math.max(1, Math.round(Number(e.servings) || 1));
     return { goal, date: todayKey(), entries };
   }
 
@@ -48,7 +50,7 @@
 
   const $ = (id) => document.getElementById(id);
   const fmt = (n) => Math.round(n).toLocaleString();
-  const fmtServings = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
+  const fmtServings = (n) => String(n);
 
   function entryCalories(entry) {
     return (entry.calories || 0) * entry.servings;
@@ -97,7 +99,7 @@
   function changeServings(id, delta) {
     const entry = findEntry(id);
     if (!entry) return;
-    entry.servings = Math.round((entry.servings + delta) * 2) / 2;
+    entry.servings += delta;
     if (entry.servings <= 0) {
       removeItem(id);
       return;
@@ -113,70 +115,74 @@
   function commit() {
     saveState();
     renderSummary();
-    renderDay();
+    renderPlate();
     renderMenu();
   }
 
-  // ---------- Rendering: summary bar ----------
+  // ---------- Rendering: plate bar (total vs goal) ----------
 
   function renderSummary() {
     const total = totalCalories();
     const goal = state.goal;
-    const left = goal - total;
+    const over = total > goal;
     $("total").textContent = fmt(total);
     $("goal-value").textContent = fmt(goal);
     $("goal-of").textContent = fmt(goal);
-    const remaining = $("remaining");
-    remaining.textContent = left >= 0 ? `${fmt(left)} left` : `${fmt(-left)} over`;
-    remaining.classList.toggle("over", left < 0);
-    const pct = Math.min(100, (total / goal) * 100);
-    $("bar-fill").style.width = `${pct}%`;
-    $("bar-fill").classList.toggle("over", left < 0);
+    $("plate-bar").classList.toggle("over", over);
+    $("bar-fill").style.width = `${Math.min(100, (total / goal) * 100)}%`;
     $("bar").setAttribute("aria-valuemax", String(goal));
     $("bar").setAttribute("aria-valuenow", String(Math.round(total)));
   }
 
-  // ---------- Rendering: "My day" list ----------
+  // ---------- Rendering: the list inside the plate bar ----------
 
-  function renderDay() {
-    const list = $("day-list");
+  function renderPlate() {
+    const list = $("plate-list");
     list.textContent = "";
-    const n = state.entries.length;
-    $("day-count").textContent = `${n} item${n === 1 ? "" : "s"} · ${fmt(totalCalories())} cal`;
-    $("day-empty").hidden = n > 0;
-    $("clear-btn").hidden = n === 0;
+    const n = state.entries.reduce((sum, e) => sum + e.servings, 0);
+    $("plate-count").textContent = n ? `· ${n} item${n === 1 ? "" : "s"}` : "";
+    $("plate-empty").hidden = state.entries.length > 0;
+    $("clear-btn").hidden = state.entries.length === 0;
 
     for (const entry of state.entries) {
       const li = document.createElement("li");
 
       const name = document.createElement("span");
-      name.className = "day-name";
+      name.className = "plate-name";
       name.textContent = entry.name;
 
       const cal = document.createElement("span");
-      cal.className = "day-cal";
+      cal.className = "plate-cal";
       cal.textContent = entry.calories == null ? "— cal" : `${fmt(entryCalories(entry))} cal`;
 
       const meta = document.createElement("span");
-      meta.className = "day-meta";
+      meta.className = "plate-meta";
       const per = entry.calories == null ? "no calorie info" : `${fmt(entry.calories)} cal each`;
       meta.textContent = [entry.hall, entry.meal, per].filter(Boolean).join(" · ");
 
       const stepper = document.createElement("span");
       stepper.className = "stepper";
       stepper.innerHTML =
-        '<button type="button" class="minus" aria-label="Less">−</button>' +
+        '<button type="button" class="minus">−</button>' +
         '<span class="qty"></span>' +
-        '<button type="button" class="plus" aria-label="More">+</button>' +
-        '<button type="button" class="remove" aria-label="Remove">✕</button>';
-      stepper.querySelector(".qty").textContent = `×${fmtServings(entry.servings)}`;
-      stepper.querySelector(".minus").addEventListener("click", () => changeServings(entry.id, -STEP));
-      stepper.querySelector(".plus").addEventListener("click", () => changeServings(entry.id, STEP));
-      stepper.querySelector(".remove").addEventListener("click", () => removeItem(entry.id));
+        '<button type="button" class="plus">+</button>';
+      stepper.querySelector(".qty").textContent = fmtServings(entry.servings);
+      const minus = stepper.querySelector(".minus");
+      const plus = stepper.querySelector(".plus");
+      minus.setAttribute("aria-label", entry.servings === 1 ? `Remove ${entry.name}` : `One less ${entry.name}`);
+      plus.setAttribute("aria-label", `One more ${entry.name}`);
+      minus.addEventListener("click", () => changeServings(entry.id, -STEP));
+      plus.addEventListener("click", () => changeServings(entry.id, STEP));
 
       li.append(name, cal, meta, stepper);
       list.append(li);
     }
+  }
+
+  function setPlateOpen(open) {
+    $("plate").classList.toggle("open", open);
+    document.body.classList.toggle("plate-open", open);
+    $("plate-bar").setAttribute("aria-expanded", String(open));
   }
 
   // ---------- Rendering: hall/meal tabs and the menu ----------
@@ -442,8 +448,14 @@
     commit();
   });
 
+  $("plate-bar").addEventListener("click", () => setPlateOpen(!$("plate").classList.contains("open")));
+  $("plate-backdrop").addEventListener("click", () => setPlateOpen(false));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") setPlateOpen(false);
+  });
+
   setupGoal();
   renderSummary();
-  renderDay();
+  renderPlate();
   loadMenu();
 })();
