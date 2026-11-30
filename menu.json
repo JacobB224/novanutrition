@@ -1,10 +1,16 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T19:55:57+00:00",
+ "generated_at": "2026-11-30T22:23:22+00:00",
  "halls": [
   {
    "hall": "Cabrini Dining Hall",
    "slug": "cabrini-dining-hall",
+   "address": "Bellesini Hall, Cabrini Campus",
+   "photo": "images/cabrini-dining-hall.jpg",
+   "hours": {
+    "open": "07:30",
+    "close": "20:00"
+   },
    "meals": [
     {
      "meal": "Breakfast",
@@ -1385,6 +1391,12 @@
   {
    "hall": "Cafe Nova",
    "slug": "cafe-nova",
+   "address": "Dougherty Hall, First Floor",
+   "photo": "images/cafe-nova.jpg",
+   "hours": {
+    "open": "10:45",
+    "close": "19:00"
+   },
    "meals": [
     {
      "meal": "Lunch",
@@ -2003,6 +2015,12 @@
   {
    "hall": "Dougherty Hall",
    "slug": "dougherty-hall",
+   "address": null,
+   "photo": "images/dougherty-hall.jpg",
+   "hours": {
+    "open": "07:00",
+    "close": "20:00"
+   },
    "meals": [
     {
      "meal": "Breakfast",
@@ -3700,6 +3718,12 @@
   {
    "hall": "St. Mary's Dining Hall",
    "slug": "st-marys-dining-hall",
+   "address": null,
+   "photo": "images/st-marys-dining-hall.jpg",
+   "hours": {
+    "open": "07:00",
+    "close": "21:00"
+   },
    "meals": [
     {
      "meal": "Breakfast",
@@ -4488,8 +4512,22 @@
    ]
   },
   {
+   "hall": "Table 1842",
+   "slug": "table-1842",
+   "address": "Bellesini Hall, Cabrini Campus",
+   "photo": "images/table-1842.jpg",
+   "hours": null,
+   "meals": []
+  },
+  {
    "hall": "The Court @ Donahue Hall",
    "slug": "donahue-hall",
+   "address": null,
+   "photo": "images/donahue-hall.jpg",
+   "hours": {
+    "open": "07:00",
+    "close": "20:00"
+   },
    "meals": [
     {
      "meal": "Breakfast",
@@ -6116,6 +6154,12 @@
   {
    "hall": "The Curley Exchange",
    "slug": "exchange-commodities",
+   "address": "Bartley Hall, Ground Floor",
+   "photo": "images/exchange-commodities.jpg",
+   "hours": {
+    "open": "07:30",
+    "close": "20:00"
+   },
    "meals": [
     {
      "meal": "Lunch",
@@ -6144,6 +6188,12 @@
   {
    "hall": "V Sushi / Nova Noodle",
    "slug": "connelly-center",
+   "address": "Connelly Center, Ground Floor",
+   "photo": "images/connelly-center.jpg",
+   "hours": {
+    "open": "11:00",
+    "close": "19:00"
+   },
    "meals": [
     {
      "meal": "Served All Day",
