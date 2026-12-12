@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T11:55:31+00:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T11:31:48+00:00",
  "halls": [
   {
    "hall": "Cabrini Dining Hall",
@@ -16,55 +16,55 @@
        "station": "Cabrini Grill",
        "items": [
         {
-         "id": "214064363",
+         "id": "214064443",
          "name": "Bacon",
          "calories": 51,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064364",
+         "id": "214064445",
          "name": "Cheddar Cheese",
          "calories": 14,
          "serving": "1 oz"
         },
         {
-         "id": "214064365",
+         "id": "214064448",
          "name": "Cooper Sharp American Cheese",
          "calories": 11,
          "serving": "1 oz"
         },
         {
-         "id": "214064366",
+         "id": "214064450",
          "name": "Egg Whites",
          "calories": 44,
          "serving": "3 oz"
         },
         {
-         "id": "214064367",
+         "id": "214064452",
          "name": "English Muffin",
          "calories": 200,
          "serving": "1 muffin"
         },
         {
-         "id": "214064368",
+         "id": "214064454",
          "name": "Just Egg ( EGG FREE)",
          "calories": 44,
          "serving": "3 oz"
         },
         {
-         "id": "214064369",
+         "id": "214064456",
          "name": "Egg",
          "calories": 71,
          "serving": "3 oz"
         },
         {
-         "id": "214064370",
+         "id": "214064458",
          "name": "Pepper Jack Cheese",
          "calories": 13,
          "serving": "1 oz"
         },
         {
-         "id": "214064371",
+         "id": "214064460",
          "name": "Pork Sausage Patty",
          "calories": 150,
          "serving": "1 1.5 oz patty"
@@ -75,67 +75,67 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214064373",
+         "id": "214064464",
          "name": "Blueberries",
          "calories": 32,
          "serving": "2 oz"
         },
         {
-         "id": "214064374",
+         "id": "214064466",
          "name": "Cottage Cheese",
          "calories": 4,
          "serving": "4 oz"
         },
         {
-         "id": "214064376",
+         "id": "214064468",
          "name": "Cantaloupe Melon",
          "calories": 19,
          "serving": "2 oz"
         },
         {
-         "id": "214064378",
+         "id": "214064469",
          "name": "Honeydew Melon",
          "calories": 20,
          "serving": "2 oz"
         },
         {
-         "id": "214064380",
+         "id": "214064470",
          "name": "Pineapple",
          "calories": 29,
          "serving": "2 oz"
         },
         {
-         "id": "214064382",
+         "id": "214064471",
          "name": "Grapes",
          "calories": 39,
          "serving": "2 oz"
         },
         {
-         "id": "214064384",
+         "id": "214064472",
          "name": "Greek Yogurt",
          "calories": 71,
          "serving": "4 oz"
         },
         {
-         "id": "214064385",
+         "id": "214064473",
          "name": "Strawberries",
          "calories": 27,
          "serving": "3 oz"
         },
         {
-         "id": "214064386",
+         "id": "214064474",
          "name": "Strawberry Yogurt",
          "calories": 100,
          "serving": "4 oz"
         },
         {
-         "id": "214064388",
+         "id": "214064475",
          "name": "Vanilla Yogurt",
          "calories": 64,
          "serving": "4 oz"
         },
         {
-         "id": "214064389",
+         "id": "214064476",
          "name": "House Made Granola",
          "calories": 110,
          "serving": "1 oz"
@@ -146,79 +146,79 @@
        "station": "Omelet Station",
        "items": [
         {
-         "id": "214064394",
+         "id": "214064478",
          "name": "Diced Pork Bacon",
          "calories": 130,
          "serving": "1 oz"
         },
         {
-         "id": "214064396",
+         "id": "214064479",
          "name": "Red Bell Pepper",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214064398",
+         "id": "214064480",
          "name": "Broccoli",
          "calories": 30,
          "serving": "2 oz"
         },
         {
-         "id": "214064400",
+         "id": "214064481",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1 oz"
         },
         {
-         "id": "214064402",
+         "id": "214064482",
          "name": "Cheddar Cheese",
          "calories": 14,
          "serving": "1 oz"
         },
         {
-         "id": "214064404",
+         "id": "214064483",
          "name": "Cooper Sharp American Cheese",
          "calories": 11,
          "serving": "1 oz"
         },
         {
-         "id": "214064406",
+         "id": "214064484",
          "name": "Tomato",
          "calories": 7,
          "serving": "1 oz"
         },
         {
-         "id": "214064407",
+         "id": "214064485",
          "name": "Egg Whites",
          "calories": 44,
          "serving": "3 oz"
         },
         {
-         "id": "214064410",
+         "id": "214064486",
          "name": "Just Egg ( Egg Free)",
          "calories": 44,
          "serving": "3 oz"
         },
         {
-         "id": "214064412",
+         "id": "214064487",
          "name": "Egg",
          "calories": 71,
          "serving": "3 oz"
         },
         {
-         "id": "214064413",
+         "id": "214064488",
          "name": "Pepper Jack Cheese",
          "calories": 13,
          "serving": "1 oz"
         },
         {
-         "id": "214064415",
+         "id": "214064489",
          "name": "Spinach",
          "calories": 7,
          "serving": "1 oz"
         },
         {
-         "id": "214064417",
+         "id": "214064490",
          "name": "Canadian Turkey Bacon",
          "calories": 46,
          "serving": "1 oz"
@@ -229,34 +229,34 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214064422",
+         "id": "214064492",
+         "name": "Crispy Bacon",
+         "calories": 99,
+         "serving": "4 slices"
+        },
+        {
+         "id": "214064493",
+         "name": "Nova Cinnamon Roll",
+         "calories": 506,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214064494",
          "name": "Morning Harvest Burrito",
          "calories": 102,
          "serving": "1 each"
         },
         {
-         "id": "214064424",
-         "name": "Hash Brown Triangle Patty",
-         "calories": 115,
-         "serving": "2 oz patty"
-        },
-        {
-         "id": "214064426",
-         "name": "Pork Sausage Link",
-         "calories": 121,
+         "id": "214064495",
+         "name": "Turkey Sausage Link",
+         "calories": 0,
          "serving": "2 links"
         },
         {
-         "id": "214064428",
-         "name": "Turkey Sausage Patties",
-         "calories": 89,
-         "serving": "1.5 ounce patty"
-        },
-        {
-         "id": "214064430",
-         "name": "Belgian Waffle",
-         "calories": 140,
-         "serving": "1 waffle 2.4 ouunces"
+         "id": "214064496",
+         "name": "Tater Tot Puffs",
+         "calories": 229,
+         "serving": "1 4 oz"
         }
        ]
       }
@@ -269,7 +269,7 @@
        "station": "Auggies Deli",
        "items": [
         {
-         "id": "214064498",
+         "id": "214064587",
          "name": "Build your own Sandwich",
          "calories": 887,
          "serving": "14 oz hoagie"
@@ -280,25 +280,25 @@
        "station": "Auggies Deli Breads",
        "items": [
         {
-         "id": "214064500",
+         "id": "214064589",
          "name": "Hoagie Roll",
          "calories": 158,
          "serving": "2 oz"
         },
         {
-         "id": "214064501",
+         "id": "214064590",
          "name": "Hoagie Roll",
          "calories": 316,
          "serving": "4 oz roll"
         },
         {
-         "id": "214064502",
+         "id": "214064591",
          "name": "Kaiser Roll",
          "calories": 83,
          "serving": "1 oz roll"
         },
         {
-         "id": "214064503",
+         "id": "214064592",
          "name": "Tortilla Wrap",
          "calories": 364,
          "serving": "4 oz wrap"
@@ -309,25 +309,25 @@
        "station": "Auggies Deli Cheeses",
        "items": [
         {
-         "id": "214064505",
+         "id": "214064594",
          "name": "Cheddar Cheese",
          "calories": 167,
          "serving": "3 oz"
         },
         {
-         "id": "214064506",
+         "id": "214064595",
          "name": "Pepper Jack Cheese",
          "calories": 202,
          "serving": "3 oz"
         },
         {
-         "id": "214064507",
+         "id": "214064596",
          "name": "Provolone Cheese",
          "calories": 299,
          "serving": "3 oz"
         },
         {
-         "id": "214064508",
+         "id": "214064597",
          "name": "Swiss Cheese",
          "calories": 334,
          "serving": "3 oz"
@@ -338,49 +338,49 @@
        "station": "Auggies Deli Condiments",
        "items": [
         {
-         "id": "214064510",
+         "id": "214064599",
          "name": "Pesto Sauce",
          "calories": 8,
          "serving": "2 oz"
         },
         {
-         "id": "214064511",
+         "id": "214064600",
          "name": "Brown Mustard",
          "calories": 314,
          "serving": "2 oz"
         },
         {
-         "id": "214064512",
+         "id": "214064601",
          "name": "Grey Poupon",
          "calories": 52,
          "serving": "2 oz"
         },
         {
-         "id": "214064513",
+         "id": "214064602",
          "name": "Honey Mustard",
          "calories": 301,
          "serving": "2 oz"
         },
         {
-         "id": "214064514",
+         "id": "214064603",
          "name": "Mayonaise",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214064515",
+         "id": "214064604",
          "name": "Olive OIl",
          "calories": 2977,
          "serving": "2 oz"
         },
         {
-         "id": "214064516",
+         "id": "214064605",
          "name": "Red WIne VInegar",
          "calories": 11,
          "serving": "2 oz"
         },
         {
-         "id": "214064517",
+         "id": "214064606",
          "name": "Yellow Mustard",
          "calories": 0,
          "serving": "2 oz"
@@ -391,19 +391,19 @@
        "station": "Auggies Deli Meats / Proteins",
        "items": [
         {
-         "id": "214064519",
+         "id": "214064608",
          "name": "Domestic Ham",
          "calories": 118,
          "serving": "3 oz"
         },
         {
-         "id": "214064520",
+         "id": "214064609",
          "name": "Salami",
          "calories": 222,
          "serving": "3 oz"
         },
         {
-         "id": "214064521",
+         "id": "214064610",
          "name": "Turkey Breast",
          "calories": 88,
          "serving": "3 oz"
@@ -414,37 +414,37 @@
        "station": "Auggies Deli Toppings",
        "items": [
         {
-         "id": "214064523",
+         "id": "214064612",
          "name": "Bacon",
          "calories": 51,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064524",
+         "id": "214064613",
          "name": "Hot Peppers",
          "calories": 3,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064525",
+         "id": "214064614",
          "name": "Pepperoni",
          "calories": 0,
          "serving": "1 2 0z"
         },
         {
-         "id": "214064526",
+         "id": "214064615",
          "name": "Pickles Chips",
          "calories": 5,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064527",
+         "id": "214064616",
          "name": "Shredded Lettuce",
          "calories": 2,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064528",
+         "id": "214064617",
          "name": "Sliced Tomato",
          "calories": 7,
          "serving": "1.5 oz"
@@ -455,49 +455,49 @@
        "station": "Cabrini Grill",
        "items": [
         {
-         "id": "214064530",
+         "id": "214064619",
          "name": "American Cheese",
          "calories": 152,
          "serving": "3 oz"
         },
         {
-         "id": "214064531",
+         "id": "214064620",
          "name": "Cheeseburger Combo",
          "calories": 608,
          "serving": "17 oz combo"
         },
         {
-         "id": "214064532",
+         "id": "214064621",
          "name": "Cheesesteak",
          "calories": 470,
          "serving": "10 oz"
         },
         {
-         "id": "214064533",
+         "id": "214064622",
          "name": "Chicken Tenders",
          "calories": 244,
          "serving": "15 oz"
         },
         {
-         "id": "214064534",
+         "id": "214064623",
          "name": "Fried Onions",
          "calories": 20,
          "serving": "1 1 ounces"
         },
         {
-         "id": "214064535",
+         "id": "214064624",
          "name": "Beyond Burger (Veg)",
          "calories": 365,
          "serving": "10 oz burger combo"
         },
         {
-         "id": "214064536",
+         "id": "214064625",
          "name": "Chips",
          "calories": 77,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064537",
+         "id": "214064626",
          "name": "French Fry",
          "calories": 252,
          "serving": "6 oz"
@@ -508,79 +508,79 @@
        "station": "Good Earth",
        "items": [
         {
-         "id": "214064539",
+         "id": "214064628",
          "name": "Bell Pepper",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214064540",
+         "id": "214064629",
          "name": "Blush Sauce",
          "calories": 356,
          "serving": "4 oz"
         },
         {
-         "id": "214064541",
+         "id": "214064630",
          "name": "Broccoli",
          "calories": 30,
          "serving": "2 oz"
         },
         {
-         "id": "214064542",
+         "id": "214064631",
          "name": "Italian Sausage",
          "calories": 228,
          "serving": "3 oz"
         },
         {
-         "id": "214064543",
+         "id": "214064632",
          "name": "Meatballs",
          "calories": 156,
          "serving": "2 oz"
         },
         {
-         "id": "214064544",
+         "id": "214064633",
          "name": "Mushrooms",
          "calories": 16,
          "serving": "2 oz"
         },
         {
-         "id": "214064545",
+         "id": "214064634",
          "name": "Parmesan Cheese",
          "calories": 113,
          "serving": "1 oz"
         },
         {
-         "id": "214064546",
+         "id": "214064635",
          "name": "Spinach",
          "calories": 7,
          "serving": "1 oz"
         },
         {
-         "id": "214064547",
+         "id": "214064636",
          "name": "Bow Tie Pasta",
          "calories": 410,
          "serving": "1 serving"
         },
         {
-         "id": "214064548",
+         "id": "214064637",
          "name": "Penne Pasta",
          "calories": 0,
          "serving": "4 oz"
         },
         {
-         "id": "214064549",
+         "id": "214064638",
          "name": "Creamy Alfredo Sauce",
          "calories": 235,
          "serving": "1 2 ounces"
         },
         {
-         "id": "214064550",
+         "id": "214064639",
          "name": "Spaghetti Sauce",
          "calories": 72,
          "serving": "1 ladle"
         },
         {
-         "id": "214064551",
+         "id": "214064640",
          "name": "Peas",
          "calories": 90,
          "serving": "1 4 ounces"
@@ -591,7 +591,7 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214064553",
+         "id": "214064642",
          "name": "Chicken",
          "calories": 109,
          "serving": "1 serving"
@@ -602,13 +602,13 @@
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214064555",
+         "id": "214064644",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214064556",
+         "id": "214064645",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -619,61 +619,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214064558",
+         "id": "214064647",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064559",
+         "id": "214064648",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214064560",
+         "id": "214064649",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064561",
+         "id": "214064650",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064562",
+         "id": "214064651",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064563",
+         "id": "214064652",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064564",
+         "id": "214064653",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064565",
+         "id": "214064654",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214064566",
+         "id": "214064655",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064567",
+         "id": "214064656",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -684,55 +684,55 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214064569",
+         "id": "214064658",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064570",
+         "id": "214064659",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064571",
+         "id": "214064660",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064572",
+         "id": "214064661",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064573",
+         "id": "214064662",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064574",
+         "id": "214064663",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064575",
+         "id": "214064664",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064576",
+         "id": "214064665",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064577",
+         "id": "214064666",
          "name": "Umami Bomb Tofu",
          "calories": 47,
          "serving": "3 oz"
@@ -743,46 +743,46 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214064579",
-         "name": "Crispy Salmon Bites",
-         "calories": 369,
-         "serving": "5 oz"
+         "id": "214064668",
+         "name": "Crispy Bacon",
+         "calories": 377,
+         "serving": "1 serving"
         },
         {
-         "id": "214064580",
-         "name": "BBQ Mushroom Sandwich",
-         "calories": 149,
-         "serving": "6 oz"
+         "id": "214064669",
+         "name": "Nova Cinnamon Roll",
+         "calories": 506,
+         "serving": "1 serving"
         },
         {
-         "id": "214064581",
-         "name": "Cous Cous with Roasted Vegetables",
-         "calories": 59,
-         "serving": "4 oz"
+         "id": "214064670",
+         "name": "Morning Harvest Burrito",
+         "calories": 102,
+         "serving": "1 each"
         },
         {
-         "id": "214064582",
+         "id": "214064671",
          "name": "Marinara Sauce",
          "calories": 88,
          "serving": "3 oz"
         },
         {
-         "id": "214064583",
-         "name": "Fettuccine with Herbed Butter Sauce",
-         "calories": 254,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064584",
+         "id": "214064672",
          "name": "Roasted Chicken",
          "calories": 123,
          "serving": "1 serving"
         },
         {
-         "id": "214064585",
-         "name": "Carrot, Broccoli and Cauliflower Medley",
-         "calories": 40,
-         "serving": "0.5 cups"
+         "id": "214064673",
+         "name": "Turkey Sausage Link",
+         "calories": 0,
+         "serving": "2 links"
+        },
+        {
+         "id": "214064674",
+         "name": "Tater Tot Puffs",
+         "calories": 229,
+         "serving": "1 4 oz"
         }
        ]
       }
@@ -792,39 +792,22 @@
      "meal": "Dinner",
      "stations": [
       {
-       "station": "Other",
-       "items": [
-        {
-         "id": "214557799",
-         "name": "Chef's Pasta Choice",
-         "calories": 268,
-         "serving": "5 oz"
-        },
-        {
-         "id": "214557802",
-         "name": "Shrimp Scampi over Linguini",
-         "calories": 1065,
-         "serving": "6 oz"
-        }
-       ]
-      },
-      {
        "station": "Auggies Deli Breads",
        "items": [
         {
-         "id": "214064676",
+         "id": "214064761",
          "name": "Hoagie Roll",
          "calories": 316,
          "serving": "4 oz roll"
         },
         {
-         "id": "214064677",
+         "id": "214064762",
          "name": "Kaiser Roll",
          "calories": 83,
          "serving": "1 oz roll"
         },
         {
-         "id": "214064678",
+         "id": "214064763",
          "name": "Tortilla Wrap",
          "calories": 364,
          "serving": "4 oz wrap"
@@ -835,25 +818,25 @@
        "station": "Auggies Deli Cheeses",
        "items": [
         {
-         "id": "214064680",
+         "id": "214064765",
          "name": "Cheddar Cheese",
          "calories": 167,
          "serving": "3 oz"
         },
         {
-         "id": "214064681",
+         "id": "214064766",
          "name": "Pepper Jack Cheese",
          "calories": 202,
          "serving": "3 oz"
         },
         {
-         "id": "214064682",
+         "id": "214064767",
          "name": "Provolone Cheese",
          "calories": 299,
          "serving": "3 oz"
         },
         {
-         "id": "214064683",
+         "id": "214064768",
          "name": "Swiss Cheese",
          "calories": 334,
          "serving": "3 oz"
@@ -864,49 +847,49 @@
        "station": "Auggies Deli Condiments",
        "items": [
         {
-         "id": "214064685",
+         "id": "214064770",
          "name": "Pesto Sauce",
          "calories": 8,
          "serving": "2 oz"
         },
         {
-         "id": "214064686",
+         "id": "214064771",
          "name": "Brown Mustard",
          "calories": 314,
          "serving": "2 oz"
         },
         {
-         "id": "214064687",
+         "id": "214064772",
          "name": "Grey Poupon",
          "calories": 52,
          "serving": "2 oz"
         },
         {
-         "id": "214064688",
+         "id": "214064773",
          "name": "Honey Mustard",
          "calories": 301,
          "serving": "2 oz"
         },
         {
-         "id": "214064689",
+         "id": "214064774",
          "name": "Mayonaise",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214064690",
+         "id": "214064775",
          "name": "Olive OIl",
          "calories": 2977,
          "serving": "2 oz"
         },
         {
-         "id": "214064691",
+         "id": "214064776",
          "name": "Red WIne VInegar",
          "calories": 11,
          "serving": "2 oz"
         },
         {
-         "id": "214064692",
+         "id": "214064777",
          "name": "Yellow Mustard",
          "calories": 0,
          "serving": "2 oz"
@@ -917,19 +900,19 @@
        "station": "Auggies Deli Meats / Proteins",
        "items": [
         {
-         "id": "214064694",
+         "id": "214064779",
          "name": "Domestic Ham",
          "calories": 118,
          "serving": "3 oz"
         },
         {
-         "id": "214064695",
+         "id": "214064780",
          "name": "Salami",
          "calories": 222,
          "serving": "3 oz"
         },
         {
-         "id": "214064696",
+         "id": "214064781",
          "name": "Turkey Breast",
          "calories": 88,
          "serving": "3 oz"
@@ -940,31 +923,31 @@
        "station": "Auggies Deli Toppings",
        "items": [
         {
-         "id": "214064698",
+         "id": "214064783",
          "name": "Hot Peppers",
          "calories": 3,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064699",
+         "id": "214064784",
          "name": "Pepperoni",
          "calories": 0,
          "serving": "1 2 0z"
         },
         {
-         "id": "214064700",
+         "id": "214064785",
          "name": "Pickles Chips",
          "calories": 5,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064701",
+         "id": "214064786",
          "name": "Shredded Lettuce",
          "calories": 2,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064702",
+         "id": "214064787",
          "name": "Sliced Tomato",
          "calories": 7,
          "serving": "1.5 oz"
@@ -975,43 +958,43 @@
        "station": "Cabrini Grill",
        "items": [
         {
-         "id": "214064704",
+         "id": "214064789",
          "name": "Cheeseburger Combo",
          "calories": 608,
          "serving": "17 oz combo"
         },
         {
-         "id": "214064705",
+         "id": "214064790",
          "name": "Cheesesteak",
          "calories": 470,
          "serving": "10 oz"
         },
         {
-         "id": "214064706",
+         "id": "214064791",
          "name": "Chicken Tenders",
          "calories": 244,
          "serving": "15 oz"
         },
         {
-         "id": "214064707",
+         "id": "214064792",
          "name": "Fried Onions",
          "calories": 20,
          "serving": "1 1 ounces"
         },
         {
-         "id": "214064708",
+         "id": "214064793",
          "name": "Beyond Burger (Veg)",
          "calories": 365,
          "serving": "10 oz burger combo"
         },
         {
-         "id": "214064709",
+         "id": "214064794",
          "name": "Chips",
          "calories": 77,
          "serving": "0.5 oz"
         },
         {
-         "id": "214064710",
+         "id": "214064795",
          "name": "French Fry",
          "calories": 252,
          "serving": "6 oz"
@@ -1022,85 +1005,85 @@
        "station": "Good Earth",
        "items": [
         {
-         "id": "214064712",
+         "id": "214064797",
          "name": "Asparagus Tips",
          "calories": 10,
          "serving": "2 oz"
         },
         {
-         "id": "214064713",
+         "id": "214064798",
          "name": "Bell Pepper",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214064714",
+         "id": "214064799",
          "name": "Blush Sauce",
          "calories": 356,
          "serving": "4 oz"
         },
         {
-         "id": "214064715",
+         "id": "214064800",
          "name": "Broccoli",
          "calories": 30,
          "serving": "2 oz"
         },
         {
-         "id": "214064716",
+         "id": "214064801",
          "name": "Italian Sausage",
          "calories": 228,
          "serving": "3 oz"
         },
         {
-         "id": "214064717",
+         "id": "214064802",
          "name": "Meatballs",
          "calories": 156,
          "serving": "2 oz"
         },
         {
-         "id": "214064718",
+         "id": "214064803",
          "name": "Mushrooms",
          "calories": 16,
          "serving": "2 oz"
         },
         {
-         "id": "214064719",
+         "id": "214064804",
          "name": "Parmesan Cheese",
          "calories": 113,
          "serving": "1 oz"
         },
         {
-         "id": "214064720",
+         "id": "214064805",
          "name": "Ricotta Cheese",
          "calories": 55,
          "serving": "1 oz"
         },
         {
-         "id": "214064721",
+         "id": "214064806",
          "name": "Spinach",
          "calories": 7,
          "serving": "1 oz"
         },
         {
-         "id": "214064722",
+         "id": "214064807",
          "name": "Bow Tie Pasta",
          "calories": 410,
          "serving": "1 serving"
         },
         {
-         "id": "214064723",
+         "id": "214064808",
          "name": "Penne Pasta",
          "calories": 0,
          "serving": "1 4 oz"
         },
         {
-         "id": "214064724",
+         "id": "214064809",
          "name": "Creamy Alfredo Sauce",
          "calories": 235,
          "serving": "1 2 ounces"
         },
         {
-         "id": "214064725",
+         "id": "214064810",
          "name": "Peas",
          "calories": 90,
          "serving": "1 4 ounces"
@@ -1111,7 +1094,7 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214064727",
+         "id": "214064812",
          "name": "Chicken",
          "calories": 109,
          "serving": "1 serving"
@@ -1119,27 +1102,16 @@
        ]
       },
       {
-       "station": "Heavenly Things",
-       "items": [
-        {
-         "id": "214064729",
-         "name": "Chef Choice Vegetable",
-         "calories": 59,
-         "serving": "4 oz servings"
-        }
-       ]
-      },
-      {
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214064731",
+         "id": "214064814",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214064732",
+         "id": "214064815",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -1150,61 +1122,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214064734",
+         "id": "214064817",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064735",
+         "id": "214064818",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214064736",
+         "id": "214064819",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064737",
+         "id": "214064820",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064738",
+         "id": "214064821",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064739",
+         "id": "214064822",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064740",
+         "id": "214064823",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064741",
+         "id": "214064824",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214064742",
+         "id": "214064825",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064743",
+         "id": "214064826",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -1215,55 +1187,55 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214064745",
+         "id": "214064828",
          "name": "Black Beans",
          "calories": 31,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064746",
+         "id": "214064829",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064747",
+         "id": "214064830",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064748",
+         "id": "214064831",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064749",
+         "id": "214064832",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064750",
+         "id": "214064833",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064751",
+         "id": "214064834",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064752",
+         "id": "214064835",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064753",
+         "id": "214064836",
          "name": "Umami Bomb Tofu",
          "calories": 47,
          "serving": "3 oz"
@@ -1274,22 +1246,46 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214557843",
-         "name": "CAT ROASTED FINGERLING POTATOES",
-         "calories": 129,
-         "serving": "1 each"
+         "id": "214064838",
+         "name": "Charred Asparagus",
+         "calories": 52,
+         "serving": "1 serving"
         },
         {
-         "id": "214064757",
+         "id": "214557845",
+         "name": "Jerk Chicken",
+         "calories": 499,
+         "serving": "1 chicken leg 8 ounces"
+        },
+        {
+         "id": "214064839",
          "name": "Marinara Sauce",
          "calories": 88,
          "serving": "3 oz"
         },
         {
-         "id": "214557844",
-         "name": "Fried Chicken",
-         "calories": 473,
-         "serving": "1 piece"
+         "id": "214064841",
+         "name": "Lemon Pepper Tilapia",
+         "calories": 197,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214064842",
+         "name": "Tuscan Mushroom",
+         "calories": 148,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214064843",
+         "name": "Roasted Rosemary Potatoes",
+         "calories": 219,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214064844",
+         "name": "Seasoned Zucchini & Summer Squash",
+         "calories": 17,
+         "serving": "0.5 cups"
         }
        ]
       }
@@ -1303,620 +1299,7 @@
    "address": "Dougherty Hall, First Floor",
    "photo": "images/cafe-nova.jpg",
    "hours": null,
-   "meals": [
-    {
-     "meal": "Lunch",
-     "stations": [
-      {
-       "station": "Cafe Nova Bowl'd",
-       "items": [
-        {
-         "id": "214064377",
-         "name": "Cova Acai Bowl",
-         "calories": 761,
-         "serving": "1 14 0z bowl"
-        },
-        {
-         "id": "214064379",
-         "name": "Coconut Sorbet bowl",
-         "calories": 761,
-         "serving": "1 14 0z bowl"
-        },
-        {
-         "id": "214064381",
-         "name": "Dragon Fruit Sorbet Bowl",
-         "calories": 624,
-         "serving": "1 14 0z bowl"
-        },
-        {
-         "id": "214064383",
-         "name": "Passion Fruit Sorbet Bowl",
-         "calories": 638,
-         "serving": "1 14 0z bowl"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Corner Grill",
-       "items": [
-        {
-         "id": "214064390",
-         "name": "Belle Air Chicken Tenders",
-         "calories": 244,
-         "serving": "15 oz"
-        },
-        {
-         "id": "214064391",
-         "name": "COVA Buffalo Chicen Cheese Seak",
-         "calories": 496,
-         "serving": "1 steak sandwich"
-        },
-        {
-         "id": "214064393",
-         "name": "Burger Combo",
-         "calories": 203,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064395",
-         "name": "Bussin' Box - Philly Chicken Steak Fries",
-         "calories": 399,
-         "serving": "18 oz bussin' boxs"
-        },
-        {
-         "id": "214064397",
-         "name": "Bussin' Box - Philly Steak Loaded Fries",
-         "calories": 182,
-         "serving": "18 oz bussin' boxs"
-        },
-        {
-         "id": "214064399",
-         "name": "Cheesesteak Combo",
-         "calories": 205,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064401",
-         "name": "Grilled Chicken Sandwich Combo",
-         "calories": 668,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064403",
-         "name": "Fries",
-         "calories": 142,
-         "serving": "1 side"
-        },
-        {
-         "id": "214064405",
-         "name": "Sweet Potato Fries",
-         "calories": 170,
-         "serving": "1 order"
-        },
-        {
-         "id": "214064408",
-         "name": "Cova Beyond Burger",
-         "calories": 365,
-         "serving": "10 oz burger combo"
-        },
-        {
-         "id": "214064409",
-         "name": "Chicken Cheesesteak",
-         "calories": 510,
-         "serving": "10 oz sandwich"
-        },
-        {
-         "id": "214064411",
-         "name": "Chicken Cheesesteak Combo",
-         "calories": 969,
-         "serving": "19 oz combo"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Cova Greens",
-       "items": [
-        {
-         "id": "214064416",
-         "name": "BB-Q Chicken Salad",
-         "calories": 1439,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064418",
-         "name": "BB-Q Chicken Salad Wrap",
-         "calories": 1322,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064420",
-         "name": "Build Your Own Salad",
-         "calories": 1522,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064421",
-         "name": "Build Your Own Wrap",
-         "calories": 1407,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064423",
-         "name": "\"COVA\" Caesar salad",
-         "calories": 1522,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064425",
-         "name": "Ceaser Salad Wrap",
-         "calories": 1407,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064427",
-         "name": "Cova Cobb Salad",
-         "calories": 509,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064429",
-         "name": "Cova Cobb Salad Wrap",
-         "calories": 436,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064431",
-         "name": "COVA  Greek Salad",
-         "calories": 1294,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064432",
-         "name": "\"COVA\" Greek Wrap",
-         "calories": 1409,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064433",
-         "name": "Greens & Grains Salad",
-         "calories": 635,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064434",
-         "name": "Italian Kitchen Salad",
-         "calories": 418,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064435",
-         "name": "Italian Kitchen Wrap",
-         "calories": 612,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064436",
-         "name": "Cova Southwest Steak Salad",
-         "calories": 516,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064437",
-         "name": "Cova Southwest Steak Wrap",
-         "calories": 568,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064438",
-         "name": "Sweet Potato Cobb Wrap",
-         "calories": 482,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064439",
-         "name": "Sweet Potato Cobb Salad",
-         "calories": 359,
-         "serving": "1 serving"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Italian Kitchen",
-       "items": [
-        {
-         "id": "214064442",
-         "name": "BBQ Chicken Flatbread",
-         "calories": 776,
-         "serving": "1 flatbread"
-        },
-        {
-         "id": "214064444",
-         "name": "Cheese Flatbread",
-         "calories": 482,
-         "serving": "1 flatbread"
-        },
-        {
-         "id": "214064446",
-         "name": "Chicken Parmesan Sandwich Combo",
-         "calories": 638,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064447",
-         "name": "Flatbread Combo",
-         "calories": 583,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064449",
-         "name": "Margherita Flatbread",
-         "calories": 583,
-         "serving": "1 flatbread"
-        },
-        {
-         "id": "214064451",
-         "name": "Pepperoni Flatbread",
-         "calories": 822,
-         "serving": "1 flatbread"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Southwest Station",
-       "items": [
-        {
-         "id": "214064455",
-         "name": "Build Your Own Burrito",
-         "calories": 1598,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064457",
-         "name": "Build your own Burrito Bowl",
-         "calories": 1065,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064459",
-         "name": "Build Your Own Deluxe  Nachos",
-         "calories": 1119,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064461",
-         "name": "Toasted Tortilla Chips & Guac",
-         "calories": 486,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064463",
-         "name": "Toasted Tortilla Chips & Queso",
-         "calories": 1006,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064465",
-         "name": "Toasted Tortilla Chips Trio",
-         "calories": 690,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064467",
-         "name": "Toasted Tortilla Chips and Pico De Gallo",
-         "calories": 413,
-         "serving": "1 bowl"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "meal": "Dinner",
-     "stations": [
-      {
-       "station": "Cafe Nova Bowl'd",
-       "items": [
-        {
-         "id": "214064377",
-         "name": "Cova Acai Bowl",
-         "calories": 761,
-         "serving": "1 14 0z bowl"
-        },
-        {
-         "id": "214064379",
-         "name": "Coconut Sorbet bowl",
-         "calories": 761,
-         "serving": "1 14 0z bowl"
-        },
-        {
-         "id": "214064381",
-         "name": "Dragon Fruit Sorbet Bowl",
-         "calories": 624,
-         "serving": "1 14 0z bowl"
-        },
-        {
-         "id": "214064383",
-         "name": "Passion Fruit Sorbet Bowl",
-         "calories": 638,
-         "serving": "1 14 0z bowl"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Corner Grill",
-       "items": [
-        {
-         "id": "214064390",
-         "name": "Belle Air Chicken Tenders",
-         "calories": 244,
-         "serving": "15 oz"
-        },
-        {
-         "id": "214064391",
-         "name": "COVA Buffalo Chicen Cheese Seak",
-         "calories": 496,
-         "serving": "1 steak sandwich"
-        },
-        {
-         "id": "214064393",
-         "name": "Burger Combo",
-         "calories": 203,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064395",
-         "name": "Bussin' Box - Philly Chicken Steak Fries",
-         "calories": 399,
-         "serving": "18 oz bussin' boxs"
-        },
-        {
-         "id": "214064397",
-         "name": "Bussin' Box - Philly Steak Loaded Fries",
-         "calories": 182,
-         "serving": "18 oz bussin' boxs"
-        },
-        {
-         "id": "214064399",
-         "name": "Cheesesteak Combo",
-         "calories": 205,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064401",
-         "name": "Grilled Chicken Sandwich Combo",
-         "calories": 668,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064403",
-         "name": "Fries",
-         "calories": 142,
-         "serving": "1 side"
-        },
-        {
-         "id": "214064405",
-         "name": "Sweet Potato Fries",
-         "calories": 170,
-         "serving": "1 order"
-        },
-        {
-         "id": "214064408",
-         "name": "Cova Beyond Burger",
-         "calories": 365,
-         "serving": "10 oz burger combo"
-        },
-        {
-         "id": "214064409",
-         "name": "Chicken Cheesesteak",
-         "calories": 510,
-         "serving": "10 oz sandwich"
-        },
-        {
-         "id": "214064411",
-         "name": "Chicken Cheesesteak Combo",
-         "calories": 969,
-         "serving": "19 oz combo"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Cova Greens",
-       "items": [
-        {
-         "id": "214064416",
-         "name": "BB-Q Chicken Salad",
-         "calories": 1439,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064418",
-         "name": "BB-Q Chicken Salad Wrap",
-         "calories": 1322,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064420",
-         "name": "Build Your Own Salad",
-         "calories": 1522,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064421",
-         "name": "Build Your Own Wrap",
-         "calories": 1407,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064423",
-         "name": "\"COVA\" Caesar salad",
-         "calories": 1522,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064425",
-         "name": "Ceaser Salad Wrap",
-         "calories": 1407,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064427",
-         "name": "Cova Cobb Salad",
-         "calories": 509,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064429",
-         "name": "Cova Cobb Salad Wrap",
-         "calories": 436,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064431",
-         "name": "COVA  Greek Salad",
-         "calories": 1294,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064432",
-         "name": "\"COVA\" Greek Wrap",
-         "calories": 1409,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064433",
-         "name": "Greens & Grains Salad",
-         "calories": 635,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064434",
-         "name": "Italian Kitchen Salad",
-         "calories": 418,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064435",
-         "name": "Italian Kitchen Wrap",
-         "calories": 612,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064436",
-         "name": "Cova Southwest Steak Salad",
-         "calories": 516,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064437",
-         "name": "Cova Southwest Steak Wrap",
-         "calories": 568,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064438",
-         "name": "Sweet Potato Cobb Wrap",
-         "calories": 482,
-         "serving": "1 wrap"
-        },
-        {
-         "id": "214064439",
-         "name": "Sweet Potato Cobb Salad",
-         "calories": 359,
-         "serving": "1 serving"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Italian Kitchen",
-       "items": [
-        {
-         "id": "214064442",
-         "name": "BBQ Chicken Flatbread",
-         "calories": 776,
-         "serving": "1 flatbread"
-        },
-        {
-         "id": "214064444",
-         "name": "Cheese Flatbread",
-         "calories": 482,
-         "serving": "1 flatbread"
-        },
-        {
-         "id": "214064446",
-         "name": "Chicken Parmesan Sandwich Combo",
-         "calories": 638,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064447",
-         "name": "Flatbread Combo",
-         "calories": 583,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064449",
-         "name": "Margherita Flatbread",
-         "calories": 583,
-         "serving": "1 flatbread"
-        },
-        {
-         "id": "214064451",
-         "name": "Pepperoni Flatbread",
-         "calories": 822,
-         "serving": "1 flatbread"
-        }
-       ]
-      },
-      {
-       "station": "Cafe Nova Southwest Station",
-       "items": [
-        {
-         "id": "214064455",
-         "name": "Build Your Own Burrito",
-         "calories": 1598,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064457",
-         "name": "Build your own Burrito Bowl",
-         "calories": 1065,
-         "serving": "1 combo"
-        },
-        {
-         "id": "214064459",
-         "name": "Build Your Own Deluxe  Nachos",
-         "calories": 1119,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064461",
-         "name": "Toasted Tortilla Chips & Guac",
-         "calories": 486,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064463",
-         "name": "Toasted Tortilla Chips & Queso",
-         "calories": 1006,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064465",
-         "name": "Toasted Tortilla Chips Trio",
-         "calories": 690,
-         "serving": "1 bowl"
-        },
-        {
-         "id": "214064467",
-         "name": "Toasted Tortilla Chips and Pico De Gallo",
-         "calories": 413,
-         "serving": "1 bowl"
-        }
-       ]
-      }
-     ]
-    }
-   ]
+   "meals": []
   },
   {
    "hall": "Dougherty Hall",
@@ -1932,25 +1315,25 @@
        "station": "Breakfast Breads",
        "items": [
         {
-         "id": "214062935",
+         "id": "214062972",
          "name": "NY Style Cinnamon Rasin Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214062936",
+         "id": "214062973",
          "name": "NY Style Everything Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214062937",
+         "id": "214062974",
          "name": "NY Style Plain Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214062938",
+         "id": "214062975",
          "name": "NY Style Sesame Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
@@ -1961,13 +1344,13 @@
        "station": "Daily Breakfast",
        "items": [
         {
-         "id": "214062940",
+         "id": "214062977",
          "name": "Assorted Muffins",
          "calories": 191,
          "serving": "1 each"
         },
         {
-         "id": "214062941",
+         "id": "214062978",
          "name": "Hard Boiled Eggs",
          "calories": 54,
          "serving": "1 egg"
@@ -1978,55 +1361,97 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214062943",
+         "id": "214062980",
          "name": "Blueberries",
          "calories": 32,
          "serving": "2 oz"
         },
         {
-         "id": "214062944",
+         "id": "214062981",
          "name": "Cottage Cheese",
          "calories": 4,
          "serving": "4 oz"
         },
         {
-         "id": "214062945",
+         "id": "214062982",
+         "name": "Cantaloupe Melon",
+         "calories": 19,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214062983",
+         "name": "Honeydew Melon",
+         "calories": 20,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214062984",
+         "name": "Pineapple",
+         "calories": 29,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214062985",
+         "name": "Grapefruit",
+         "calories": 29,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214062986",
+         "name": "Grapes",
+         "calories": 39,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214062987",
          "name": "Greek Yogurt",
          "calories": 71,
          "serving": "4 oz"
         },
         {
-         "id": "214062946",
+         "id": "214062988",
          "name": "Strawberries",
          "calories": 27,
          "serving": "3 oz"
         },
         {
-         "id": "214062947",
+         "id": "214062989",
          "name": "Strawberry Yogurt",
          "calories": 100,
          "serving": "4 oz"
         },
         {
-         "id": "214062948",
+         "id": "214062990",
          "name": "Vanilla Yogurt",
          "calories": 64,
          "serving": "4 oz"
         },
         {
-         "id": "214062949",
+         "id": "214062991",
          "name": "House Made Granola",
          "calories": 110,
          "serving": "1 oz"
         },
         {
-         "id": "214062950",
+         "id": "214062992",
          "name": "Chia Pudding",
          "calories": 601,
          "serving": "4 oz"
         },
         {
-         "id": "214062951",
+         "id": "214062993",
+         "name": "Overnight Oats",
+         "calories": 1127,
+         "serving": "10 oz"
+        },
+        {
+         "id": "214062994",
+         "name": "Fresh Berries",
+         "calories": 30,
+         "serving": "1 ptn 2.3 oz"
+        },
+        {
+         "id": "214062995",
          "name": "House Made Granola",
          "calories": 110,
          "serving": "1 oz"
@@ -2037,25 +1462,25 @@
        "station": "Heavenly Things",
        "items": [
         {
-         "id": "214062953",
+         "id": "214062997",
          "name": "Just Egg Available ( Egg Free )",
          "calories": 59,
          "serving": "4 oz"
         },
         {
-         "id": "214062954",
+         "id": "214062998",
          "name": "Eggs and Omelets",
          "calories": 138,
          "serving": "7 oz"
         },
         {
-         "id": "214062955",
+         "id": "214062999",
          "name": "Scrambled Eggs",
          "calories": 177,
          "serving": "1 4 oz"
         },
         {
-         "id": "214062956",
+         "id": "214063000",
          "name": "Scrambled Egg Whites",
          "calories": 17,
          "serving": "1 4 oz"
@@ -2066,19 +1491,19 @@
        "station": "Spreadables Bar",
        "items": [
         {
-         "id": "214062958",
+         "id": "214063002",
          "name": "Housemade Jam",
          "calories": 32,
          "serving": "2 oz"
         },
         {
-         "id": "214062959",
+         "id": "214063003",
          "name": "Whipped Butter",
          "calories": 407,
          "serving": "2 oz"
         },
         {
-         "id": "214062960",
+         "id": "214063004",
          "name": "Whipped Cream Cheese",
          "calories": 162,
          "serving": "2 oz"
@@ -2089,16 +1514,10 @@
        "station": "The Fryery",
        "items": [
         {
-         "id": "214062962",
-         "name": "Texas French Toast",
-         "calories": 188,
-         "serving": "2 slice"
-        },
-        {
-         "id": "214062963",
-         "name": "Maple Syrup",
-         "calories": 7,
-         "serving": "2 oz"
+         "id": "214063006",
+         "name": "Breakfast Sandwich",
+         "calories": 652,
+         "serving": "1 sandwich"
         }
        ]
       },
@@ -2106,40 +1525,40 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214062965",
-         "name": "Breakfast Quesadilla",
-         "calories": 1117,
-         "serving": "7.4 oz"
+         "id": "214063008",
+         "name": "Crispy Bacon",
+         "calories": 99,
+         "serving": "4 slices"
         },
         {
-         "id": "214062966",
+         "id": "214063009",
          "name": "100% Natural Rolled Oatmeal",
          "calories": 88,
          "serving": "5 oz bowl"
         },
         {
-         "id": "214062967",
+         "id": "214063010",
+         "name": "Nova Cinnamon Roll",
+         "calories": 506,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063011",
          "name": "Morning Harvest Burrito",
          "calories": 102,
          "serving": "1 each"
         },
         {
-         "id": "214062968",
-         "name": "Hash Brown Triangle Patty",
-         "calories": 115,
-         "serving": "2 oz patty"
-        },
-        {
-         "id": "214062969",
-         "name": "Pork Sausage Link",
-         "calories": 121,
+         "id": "214063012",
+         "name": "Turkey Sausage Link",
+         "calories": 0,
          "serving": "2 links"
         },
         {
-         "id": "214062970",
-         "name": "Turkey Canadian Bacon",
-         "calories": 46,
-         "serving": "1 slice"
+         "id": "214063013",
+         "name": "Tater Tot Puffs",
+         "calories": 229,
+         "serving": "1 4 oz"
         }
        ]
       }
@@ -2152,19 +1571,19 @@
        "station": "Auggies Deli",
        "items": [
         {
-         "id": "214063137",
+         "id": "214063019",
          "name": "Chickpea Salad",
          "calories": 255,
          "serving": "1 sandwich"
         },
         {
-         "id": "214063138",
+         "id": "214063020",
          "name": "House Made Hummus",
          "calories": 57,
          "serving": "1 2 oz"
         },
         {
-         "id": "214063139",
+         "id": "214063021",
          "name": "Vegan Option : Falafel",
          "calories": 53,
          "serving": "1 4 ounces"
@@ -2175,31 +1594,31 @@
        "station": "Auggies Deli Breads",
        "items": [
         {
-         "id": "214063141",
+         "id": "214063023",
          "name": "Assorted Wraps",
          "calories": 287,
          "serving": "3 oz"
         },
         {
-         "id": "214063142",
+         "id": "214063024",
          "name": "Hoagie Roll",
          "calories": 158,
          "serving": "2 oz"
         },
         {
-         "id": "214063143",
+         "id": "214063025",
          "name": "Multigrain Bread",
          "calories": 151,
          "serving": "2 oz"
         },
         {
-         "id": "214063144",
+         "id": "214063026",
          "name": "Country Wheat Bread",
          "calories": 226,
          "serving": "2 oz"
         },
         {
-         "id": "214063145",
+         "id": "214063027",
          "name": "Country White Bread",
          "calories": 38,
          "serving": "2 oz"
@@ -2210,43 +1629,43 @@
        "station": "Auggies Deli Cheeses",
        "items": [
         {
-         "id": "214063147",
+         "id": "214063029",
          "name": "American Cheese",
          "calories": 152,
          "serving": "3 oz"
         },
         {
-         "id": "214063148",
+         "id": "214063030",
          "name": "Cheddar Cheese",
          "calories": 167,
          "serving": "3 oz"
         },
         {
-         "id": "214063149",
+         "id": "214063031",
          "name": "Fresh Mozzarella Cheese",
          "calories": 210,
          "serving": "3 oz"
         },
         {
-         "id": "214063150",
+         "id": "214063032",
          "name": "Pepper Jack Cheese",
          "calories": 202,
          "serving": "3 oz"
         },
         {
-         "id": "214063151",
+         "id": "214063033",
          "name": "Provolone Cheese",
          "calories": 299,
          "serving": "3 oz"
         },
         {
-         "id": "214063152",
+         "id": "214063034",
          "name": "Domestic Swiss Cheese",
          "calories": 334,
          "serving": "3 oz"
         },
         {
-         "id": "214063153",
+         "id": "214063035",
          "name": "Assorted Dairy Free Cheese",
          "calories": 108,
          "serving": "2 oz"
@@ -2257,55 +1676,55 @@
        "station": "Auggies Deli Condiments",
        "items": [
         {
-         "id": "214063155",
+         "id": "214063037",
          "name": "Brown Spicy Mustard",
          "calories": 60,
          "serving": "2 oz"
         },
         {
-         "id": "214063156",
+         "id": "214063038",
          "name": "Dijon Mustard",
          "calories": 15,
          "serving": "2 oz"
         },
         {
-         "id": "214063157",
+         "id": "214063039",
          "name": "Honey Mustard",
          "calories": 301,
          "serving": "2 oz"
         },
         {
-         "id": "214063158",
+         "id": "214063040",
          "name": "Hot Sauce",
          "calories": 6,
          "serving": "2 oz"
         },
         {
-         "id": "214063159",
+         "id": "214063041",
          "name": "Olive Oil",
          "calories": 2977,
          "serving": "2 oz"
         },
         {
-         "id": "214063160",
+         "id": "214063042",
          "name": "Pesto Sauce",
          "calories": 8,
          "serving": "2 oz"
         },
         {
-         "id": "214063161",
+         "id": "214063043",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
         },
         {
-         "id": "214063162",
+         "id": "214063044",
          "name": "Yellow Mustard",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214063163",
+         "id": "214063045",
          "name": "Vegan Option : Just Mayo",
          "calories": 0,
          "serving": "2 oz"
@@ -2316,31 +1735,31 @@
        "station": "Auggies Deli Meats / Proteins",
        "items": [
         {
-         "id": "214063165",
+         "id": "214063047",
          "name": "Grilled Chicken",
          "calories": 88,
          "serving": "3 oz"
         },
         {
-         "id": "214063166",
+         "id": "214063048",
          "name": "Domestic Ham",
          "calories": 78,
          "serving": "3 oz"
         },
         {
-         "id": "214063167",
+         "id": "214063049",
          "name": "Genoa Salami",
          "calories": 222,
          "serving": "3 oz"
         },
         {
-         "id": "214063168",
+         "id": "214063050",
          "name": "Turkey Breast",
          "calories": 88,
          "serving": "3 oz"
         },
         {
-         "id": "214063169",
+         "id": "214063051",
          "name": "Roasted Vegetables",
          "calories": 57,
          "serving": "3 oz"
@@ -2351,43 +1770,43 @@
        "station": "Auggies Deli Toppings",
        "items": [
         {
-         "id": "214063171",
+         "id": "214063053",
          "name": "Bacon",
          "calories": 51,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063172",
+         "id": "214063054",
          "name": "Green Leaf Lettuce",
          "calories": 2,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063173",
+         "id": "214063055",
          "name": "Hot Peppers",
          "calories": 3,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063174",
+         "id": "214063056",
          "name": "Dill Pickles",
          "calories": 5,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063175",
+         "id": "214063057",
          "name": "Sliced Red Onion",
          "calories": 5,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063176",
+         "id": "214063058",
          "name": "Sweet Peppers",
          "calories": 3,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063177",
+         "id": "214063059",
          "name": "Sliced Tomato",
          "calories": 7,
          "serving": "1.5 oz"
@@ -2395,40 +1814,80 @@
        ]
       },
       {
+       "station": "Breakfast Breads",
+       "items": [
+        {
+         "id": "214063061",
+         "name": "NY Style Cinnamon Rasin Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        },
+        {
+         "id": "214063062",
+         "name": "NY Style Everything Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        },
+        {
+         "id": "214063063",
+         "name": "NY Style Plain Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        },
+        {
+         "id": "214063064",
+         "name": "NY Style Sesame Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        }
+       ]
+      },
+      {
+       "station": "Daily Breakfast",
+       "items": [
+        {
+         "id": "214063066",
+         "name": "Assorted Muffins",
+         "calories": 191,
+         "serving": "1 each"
+        }
+       ]
+      },
+      {
        "station": "Desserts",
        "items": [
         {
-         "id": "214063179",
+         "id": "214063068",
          "name": "Chocolate Chip Cookie (Veg)",
          "calories": 236,
          "serving": "2 ozchoc chip cook"
         },
         {
-         "id": "214063180",
+         "id": "214063069",
          "name": "Fudge Brownie Cookie",
          "calories": 177,
          "serving": "1 cookie"
         },
         {
-         "id": "214063181",
+         "id": "214063070",
          "name": "Chocolate Soft Serve Ice Cream",
          "calories": 514,
          "serving": "5 oz"
         },
         {
-         "id": "214063182",
+         "id": "214063071",
          "name": "Vanilla Soft Serve Ice Cream",
          "calories": 514,
          "serving": "5 oz"
         },
         {
-         "id": "214063183",
+         "id": "214063072",
          "name": "Oatmeal Cranberry Cookie",
          "calories": 177,
          "serving": "1.5 oz cookie"
         },
         {
-         "id": "214063184",
+         "id": "214063073",
          "name": "Chewy Brownies",
          "calories": 486,
          "serving": "1 brownie"
@@ -2436,123 +1895,64 @@
        ]
       },
       {
-       "station": "Good Earth",
-       "items": [
-        {
-         "id": "214063186",
-         "name": "Asparagus Tips",
-         "calories": 10,
-         "serving": "2 oz"
-        },
-        {
-         "id": "214063187",
-         "name": "Bell Pepper",
-         "calories": 0,
-         "serving": "2 oz"
-        },
-        {
-         "id": "214063188",
-         "name": "Blush Sauce",
-         "calories": 356,
-         "serving": "4 oz"
-        },
-        {
-         "id": "214063189",
-         "name": "Broccoli",
-         "calories": 30,
-         "serving": "2 oz"
-        },
-        {
-         "id": "214063190",
-         "name": "Italian Sausage",
-         "calories": 228,
-         "serving": "3 oz"
-        },
-        {
-         "id": "214063191",
-         "name": "Meatballs",
-         "calories": 156,
-         "serving": "2 oz"
-        },
-        {
-         "id": "214063192",
-         "name": "Mushrooms",
-         "calories": 16,
-         "serving": "2 oz"
-        },
-        {
-         "id": "214063193",
-         "name": "Parmesan Cheese",
-         "calories": 113,
-         "serving": "1 oz"
-        },
-        {
-         "id": "214063194",
-         "name": "Ricotta Cheese",
-         "calories": 55,
-         "serving": "1 oz"
-        },
-        {
-         "id": "214063195",
-         "name": "Spinach",
-         "calories": 7,
-         "serving": "1 oz"
-        },
-        {
-         "id": "214063196",
-         "name": "Bow Tie Pasta",
-         "calories": 410,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214063197",
-         "name": "Penne Pasta",
-         "calories": 0,
-         "serving": "4 oz"
-        },
-        {
-         "id": "214063198",
-         "name": "Creamy Alfredo Sauce",
-         "calories": 235,
-         "serving": "1 2 ounces"
-        },
-        {
-         "id": "214063199",
-         "name": "Spaghetti Sauce",
-         "calories": 2604,
-         "serving": "1 gallons"
-        }
-       ]
-      },
-      {
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214063201",
-         "name": "Chicken",
-         "calories": 109,
-         "serving": "1 serving"
+         "id": "214063075",
+         "name": "House Made Granola",
+         "calories": 110,
+         "serving": "1 oz"
         },
         {
-         "id": "214063202",
+         "id": "214063076",
+         "name": "Chia Pudding",
+         "calories": 601,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214063077",
+         "name": "Overnight Oats",
+         "calories": 1127,
+         "serving": "10 oz"
+        },
+        {
+         "id": "214063078",
+         "name": "Cottage Cheese",
+         "calories": 122,
+         "serving": "6 oz"
+        },
+        {
+         "id": "214063079",
+         "name": "Fresh Berries",
+         "calories": 30,
+         "serving": "1 ptn 2.3 oz"
+        },
+        {
+         "id": "214063080",
          "name": "Celery Sticks",
          "calories": null,
          "serving": "1 serving"
         },
         {
-         "id": "214063203",
+         "id": "214063081",
+         "name": "House Made Granola",
+         "calories": 110,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214063082",
          "name": "Grilled Pita",
          "calories": 66,
          "serving": "4 oz"
         },
         {
-         "id": "214063204",
+         "id": "214063083",
          "name": "House Made Red Pepper Hummus",
          "calories": 111,
          "serving": "3 oz"
         },
         {
-         "id": "214063205",
+         "id": "214063084",
          "name": "House Made Hummus",
          "calories": 86,
          "serving": "3 oz"
@@ -2563,19 +1963,25 @@
        "station": "Heavenly Things",
        "items": [
         {
-         "id": "214063207",
-         "name": "Meatballs in Tomato Sauce",
-         "calories": 611,
-         "serving": "1 4 oz"
+         "id": "214063086",
+         "name": "Just Egg Available ( Egg Free )",
+         "calories": 59,
+         "serving": "4 oz"
         },
         {
-         "id": "214063208",
+         "id": "214063087",
          "name": "Chef Choice Vegetable",
          "calories": 59,
          "serving": "4 oz servings"
         },
         {
-         "id": "214063209",
+         "id": "214063088",
+         "name": "Eggs and Omelets",
+         "calories": 138,
+         "serving": "7 oz"
+        },
+        {
+         "id": "214063089",
          "name": "Grilled Chicken",
          "calories": 209,
          "serving": "0.25 ouunce chicken"
@@ -2583,45 +1989,16 @@
        ]
       },
       {
-       "station": "Red Lantern",
-       "items": [
-        {
-         "id": "214063211",
-         "name": "Beef and Broccoli",
-         "calories": 90,
-         "serving": "3 oz"
-        },
-        {
-         "id": "214063212",
-         "name": "Stir Fried Noodles",
-         "calories": 151,
-         "serving": "5 oz"
-        },
-        {
-         "id": "214063213",
-         "name": "Super Greens",
-         "calories": 135,
-         "serving": "5 oz"
-        },
-        {
-         "id": "214063214",
-         "name": "Teriyaki Chicken",
-         "calories": 431,
-         "serving": "6 oz"
-        }
-       ]
-      },
-      {
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214063216",
+         "id": "214063091",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214063217",
+         "id": "214063092",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -2632,61 +2009,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214063219",
+         "id": "214063094",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063220",
+         "id": "214063095",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214063221",
+         "id": "214063096",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063222",
+         "id": "214063097",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063223",
+         "id": "214063098",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063224",
+         "id": "214063099",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063225",
+         "id": "214063100",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063226",
+         "id": "214063101",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214063227",
+         "id": "214063102",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063228",
+         "id": "214063103",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -2697,117 +2074,117 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214063230",
+         "id": "214063105",
          "name": "Black Beans",
          "calories": 31,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063231",
+         "id": "214063106",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063232",
-         "name": "Roasted Brussels Sprouts",
-         "calories": 348,
-         "serving": "3 oz"
-        },
-        {
-         "id": "214063233",
+         "id": "214063107",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063234",
+         "id": "214063108",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063235",
+         "id": "214063109",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063236",
+         "id": "214063110",
          "name": "Lemon & Herb Quinoa",
          "calories": 456,
          "serving": "1 6 ounces"
         },
         {
-         "id": "214063237",
+         "id": "214063111",
          "name": "Miso Chicken",
          "calories": 356,
          "serving": "4 oz"
         },
         {
-         "id": "214063238",
+         "id": "214063112",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063239",
+         "id": "214063113",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063240",
+         "id": "214063114",
          "name": "Parmesan Blue Cheese Crisp",
          "calories": 103,
          "serving": "1 oz"
         },
         {
-         "id": "214063241",
+         "id": "214063115",
          "name": "Pickled Shallots",
          "calories": 10,
          "serving": "1 serving"
         },
         {
-         "id": "214063242",
+         "id": "214063116",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063243",
+         "id": "214063117",
          "name": "Roasted Chickpeas",
          "calories": 26,
          "serving": "1 oz"
         },
         {
-         "id": "214063244",
+         "id": "214063118",
          "name": "Marinated Artichokes",
          "calories": 38,
          "serving": "3 oz"
         },
         {
-         "id": "214063245",
+         "id": "214063119",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063246",
+         "id": "214063120",
          "name": "Spiced Pepitas",
          "calories": 170,
          "serving": "1 oz"
         },
         {
-         "id": "214063247",
+         "id": "214063121",
          "name": "Sweet Potatoes",
          "calories": 0,
          "serving": "3 oz"
         },
         {
-         "id": "214063248",
+         "id": "214063122",
          "name": "Umami Bomb Tofu",
          "calories": 47,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063123",
+         "name": "Blackened Chicken",
+         "calories": 518,
          "serving": "3 oz"
         }
        ]
@@ -2816,15 +2193,9 @@
        "station": "Soup",
        "items": [
         {
-         "id": "214063250",
-         "name": "Fish Chowder",
-         "calories": 197,
-         "serving": "1 6 oz"
-        },
-        {
-         "id": "214063251",
-         "name": "Mediterranean Soup",
-         "calories": 44,
+         "id": "214063125",
+         "name": "Minestrone Soup",
+         "calories": 49,
          "serving": "8 oz"
         }
        ]
@@ -2833,16 +2204,16 @@
        "station": "The Fryery",
        "items": [
         {
-         "id": "214063253",
-         "name": "Waffle Fries",
-         "calories": 257,
-         "serving": "1 serving"
+         "id": "214063127",
+         "name": "Buffalo Chicken Cheese Steak",
+         "calories": 440,
+         "serving": "1 sandwich"
         },
         {
-         "id": "214063254",
-         "name": "Fried Flounder Sandwich",
-         "calories": 306,
-         "serving": "1 sandwich"
+         "id": "214063128",
+         "name": "Steak Fries",
+         "calories": 168,
+         "serving": "1 4 oz"
         }
        ]
       },
@@ -2850,40 +2221,40 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214063256",
-         "name": "Balsamic Braised Kale",
-         "calories": 43,
-         "serving": "3 oz"
+         "id": "214063130",
+         "name": "Crispy Bacon",
+         "calories": 377,
+         "serving": "1 serving"
         },
         {
-         "id": "214063257",
-         "name": "Capri Vegetables",
-         "calories": 27,
-         "serving": "4 oz"
+         "id": "214063131",
+         "name": "100% Natural Rolled Oatmeal",
+         "calories": 88,
+         "serving": "5 oz bowl"
         },
         {
-         "id": "214063258",
-         "name": "Grilled Rachel Sandwich",
-         "calories": 288,
-         "serving": "0.5 sandwich 4.5 oz"
+         "id": "214063132",
+         "name": "Nova Cinnamon Roll",
+         "calories": 506,
+         "serving": "1 serving"
         },
         {
-         "id": "214063259",
-         "name": "Lemon & Herb Quinoa with Baked Tofu",
-         "calories": 313,
-         "serving": "1 6 ounces"
+         "id": "214063133",
+         "name": "Morning Harvest Burrito",
+         "calories": 102,
+         "serving": "1 each"
         },
         {
-         "id": "214063260",
-         "name": "Roasted Potato Rounds with Green Onion",
-         "calories": 120,
+         "id": "214063134",
+         "name": "Turkey Sausage Link",
+         "calories": 0,
+         "serving": "2 links"
+        },
+        {
+         "id": "214063135",
+         "name": "Tater Tot Puffs",
+         "calories": 229,
          "serving": "1 4 oz"
-        },
-        {
-         "id": "214063261",
-         "name": "Tartar Sauce",
-         "calories": 35,
-         "serving": "1 oz"
         }
        ]
       }
@@ -2896,19 +2267,19 @@
        "station": "Auggies Deli",
        "items": [
         {
-         "id": "214063266",
+         "id": "214063381",
          "name": "Chickpea Salad",
          "calories": 255,
          "serving": "1 sandwich"
         },
         {
-         "id": "214063267",
+         "id": "214063382",
          "name": "House Made Hummus",
          "calories": 57,
          "serving": "1 2 oz"
         },
         {
-         "id": "214063268",
+         "id": "214063383",
          "name": "Vegan Option : Falafel",
          "calories": 53,
          "serving": "1 4 ounces"
@@ -2919,37 +2290,37 @@
        "station": "Auggies Deli Breads",
        "items": [
         {
-         "id": "214063270",
+         "id": "214063385",
          "name": "100% Whole Grain Bread",
          "calories": 9,
          "serving": "2 oz"
         },
         {
-         "id": "214063271",
+         "id": "214063386",
          "name": "Assorted Wraps",
          "calories": 287,
          "serving": "3 oz"
         },
         {
-         "id": "214063272",
+         "id": "214063387",
          "name": "Hoagie Roll",
          "calories": 158,
          "serving": "2 oz"
         },
         {
-         "id": "214063273",
+         "id": "214063388",
          "name": "Multigrain Bread",
          "calories": 151,
          "serving": "2 oz"
         },
         {
-         "id": "214063274",
+         "id": "214063389",
          "name": "Country Wheat Bread",
          "calories": 226,
          "serving": "2 oz"
         },
         {
-         "id": "214063275",
+         "id": "214063390",
          "name": "Country White Bread",
          "calories": 38,
          "serving": "2 oz"
@@ -2960,43 +2331,43 @@
        "station": "Auggies Deli Cheeses",
        "items": [
         {
-         "id": "214063277",
+         "id": "214063392",
          "name": "American Cheese",
          "calories": 152,
          "serving": "3 oz"
         },
         {
-         "id": "214063278",
+         "id": "214063393",
          "name": "Cheddar Cheese",
          "calories": 167,
          "serving": "3 oz"
         },
         {
-         "id": "214063279",
+         "id": "214063394",
          "name": "Fresh Mozzarella Cheese",
          "calories": 210,
          "serving": "3 oz"
         },
         {
-         "id": "214063280",
+         "id": "214063395",
          "name": "Pepper Jack Cheese",
          "calories": 202,
          "serving": "3 oz"
         },
         {
-         "id": "214063281",
+         "id": "214063396",
          "name": "Provolone Cheese",
          "calories": 299,
          "serving": "3 oz"
         },
         {
-         "id": "214063282",
+         "id": "214063397",
          "name": "Domestic Swiss Cheese",
          "calories": 334,
          "serving": "3 oz"
         },
         {
-         "id": "214063283",
+         "id": "214063398",
          "name": "Assorted Dairy Free Cheese",
          "calories": 108,
          "serving": "2 oz"
@@ -3007,55 +2378,55 @@
        "station": "Auggies Deli Condiments",
        "items": [
         {
-         "id": "214063285",
+         "id": "214063400",
          "name": "Brown Spicy Mustard",
          "calories": 60,
          "serving": "2 oz"
         },
         {
-         "id": "214063286",
+         "id": "214063401",
          "name": "Dijon Mustard",
          "calories": 15,
          "serving": "2 oz"
         },
         {
-         "id": "214063287",
+         "id": "214063402",
          "name": "Honey Mustard",
          "calories": 301,
          "serving": "2 oz"
         },
         {
-         "id": "214063288",
+         "id": "214063403",
          "name": "Hot Sauce",
          "calories": 6,
          "serving": "2 oz"
         },
         {
-         "id": "214063289",
+         "id": "214063404",
          "name": "Olive Oil",
          "calories": 2977,
          "serving": "2 oz"
         },
         {
-         "id": "214063290",
+         "id": "214063405",
          "name": "Pesto Sauce",
          "calories": 8,
          "serving": "2 oz"
         },
         {
-         "id": "214063291",
+         "id": "214063406",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
         },
         {
-         "id": "214063292",
+         "id": "214063407",
          "name": "Yellow Mustard",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214063293",
+         "id": "214063408",
          "name": "Vegan Option : Just Mayo",
          "calories": 0,
          "serving": "2 oz"
@@ -3066,31 +2437,31 @@
        "station": "Auggies Deli Meats / Proteins",
        "items": [
         {
-         "id": "214063295",
+         "id": "214063410",
          "name": "Grilled Chicken",
          "calories": 88,
          "serving": "3 oz"
         },
         {
-         "id": "214063296",
+         "id": "214063411",
          "name": "Domestic Ham",
          "calories": 78,
          "serving": "3 oz"
         },
         {
-         "id": "214063297",
+         "id": "214063412",
          "name": "Genoa Salami",
          "calories": 222,
          "serving": "3 oz"
         },
         {
-         "id": "214063298",
+         "id": "214063413",
          "name": "Turkey Breast",
          "calories": 88,
          "serving": "3 oz"
         },
         {
-         "id": "214063299",
+         "id": "214063414",
          "name": "Roasted Vegetables",
          "calories": 57,
          "serving": "3 oz"
@@ -3101,43 +2472,43 @@
        "station": "Auggies Deli Toppings",
        "items": [
         {
-         "id": "214063301",
+         "id": "214063416",
          "name": "Bacon",
          "calories": 51,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063302",
+         "id": "214063417",
          "name": "Green Leaf Lettuce",
          "calories": 2,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063303",
+         "id": "214063418",
          "name": "Hot Peppers",
          "calories": 3,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063304",
+         "id": "214063419",
          "name": "Dill Pickles",
          "calories": 5,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063305",
+         "id": "214063420",
          "name": "Sliced Red Onion",
          "calories": 5,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063306",
+         "id": "214063421",
          "name": "Sweet Peppers",
          "calories": 3,
          "serving": "0.5 oz"
         },
         {
-         "id": "214063307",
+         "id": "214063422",
          "name": "Sliced Tomato",
          "calories": 7,
          "serving": "1.5 oz"
@@ -3148,19 +2519,19 @@
        "station": "Desserts",
        "items": [
         {
-         "id": "214063309",
+         "id": "214063424",
          "name": "Chocolate Soft Serve Ice Cream",
          "calories": 514,
          "serving": "5 oz"
         },
         {
-         "id": "214063310",
+         "id": "214063425",
          "name": "Vanilla Soft Serve Ice Cream",
          "calories": 514,
          "serving": "5 oz"
         },
         {
-         "id": "214063311",
+         "id": "214063426",
          "name": "Decorated Cake",
          "calories": 306,
          "serving": "1 serving"
@@ -3171,85 +2542,85 @@
        "station": "Good Earth",
        "items": [
         {
-         "id": "214063313",
+         "id": "214063428",
          "name": "Asparagus Tips",
          "calories": 10,
          "serving": "2 oz"
         },
         {
-         "id": "214063314",
+         "id": "214063429",
          "name": "Bell Pepper",
          "calories": 0,
          "serving": "2 oz"
         },
         {
-         "id": "214063315",
+         "id": "214063430",
          "name": "Blush Sauce",
          "calories": 356,
          "serving": "4 oz"
         },
         {
-         "id": "214063316",
+         "id": "214063431",
          "name": "Broccoli",
          "calories": 30,
          "serving": "2 oz"
         },
         {
-         "id": "214063317",
+         "id": "214063432",
          "name": "Italian Sausage",
          "calories": 228,
          "serving": "3 oz"
         },
         {
-         "id": "214063318",
+         "id": "214063433",
          "name": "Meatballs",
          "calories": 156,
          "serving": "2 oz"
         },
         {
-         "id": "214063319",
+         "id": "214063434",
          "name": "Mushrooms",
          "calories": 16,
          "serving": "2 oz"
         },
         {
-         "id": "214063320",
+         "id": "214063435",
          "name": "Parmesan Cheese",
          "calories": 113,
          "serving": "1 oz"
         },
         {
-         "id": "214063321",
+         "id": "214063436",
          "name": "Ricotta Cheese",
          "calories": 55,
          "serving": "1 oz"
         },
         {
-         "id": "214063322",
+         "id": "214063437",
          "name": "Spinach",
          "calories": 7,
          "serving": "1 oz"
         },
         {
-         "id": "214063323",
+         "id": "214063438",
          "name": "Bow Tie Pasta",
          "calories": 410,
          "serving": "1 serving"
         },
         {
-         "id": "214063324",
+         "id": "214063439",
          "name": "Penne Pasta",
          "calories": 0,
          "serving": "1 4 oz"
         },
         {
-         "id": "214063325",
+         "id": "214063440",
          "name": "Creamy Alfredo Sauce",
          "calories": 235,
          "serving": "1 2 ounces"
         },
         {
-         "id": "214063326",
+         "id": "214063441",
          "name": "Spaghetti Sauce",
          "calories": 81,
          "serving": "4 oz"
@@ -3260,37 +2631,37 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214063328",
+         "id": "214063443",
          "name": "Chicken",
          "calories": 109,
          "serving": "1 serving"
         },
         {
-         "id": "214063329",
+         "id": "214063444",
          "name": "Cottage Cheese",
          "calories": 122,
          "serving": "6 oz"
         },
         {
-         "id": "214063330",
+         "id": "214063445",
          "name": "Celery Sticks",
          "calories": null,
          "serving": "1 serving"
         },
         {
-         "id": "214063331",
+         "id": "214063446",
          "name": "Grilled Pita",
          "calories": 66,
          "serving": "4 oz"
         },
         {
-         "id": "214063332",
+         "id": "214063447",
          "name": "House Made Red Pepper Hummus",
          "calories": 111,
          "serving": "3 oz"
         },
         {
-         "id": "214063333",
+         "id": "214063448",
          "name": "House Made Hummus",
          "calories": 86,
          "serving": "3 oz"
@@ -3301,13 +2672,13 @@
        "station": "Heavenly Things",
        "items": [
         {
-         "id": "214063335",
+         "id": "214063450",
          "name": "Chef Choice Vegetable",
          "calories": 59,
          "serving": "4 oz servings"
         },
         {
-         "id": "214063336",
+         "id": "214063451",
          "name": "Grilled Chicken",
          "calories": 209,
          "serving": "0.25 ouunce chicken"
@@ -3318,13 +2689,13 @@
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214063338",
+         "id": "214063453",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214063339",
+         "id": "214063454",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -3335,61 +2706,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214063341",
+         "id": "214063456",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063342",
+         "id": "214063457",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214063343",
+         "id": "214063458",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063344",
+         "id": "214063459",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063345",
+         "id": "214063460",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063346",
+         "id": "214063461",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063347",
+         "id": "214063462",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063348",
+         "id": "214063463",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214063349",
+         "id": "214063464",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063350",
+         "id": "214063465",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -3400,109 +2771,109 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214063352",
+         "id": "214063467",
          "name": "Black Beans",
          "calories": 31,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063353",
+         "id": "214063468",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063354",
+         "id": "214063469",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063355",
+         "id": "214063470",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063356",
+         "id": "214063471",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063357",
+         "id": "214063472",
          "name": "Lemon & Herb Quinoa",
          "calories": 456,
          "serving": "1 6 ounces"
         },
         {
-         "id": "214063358",
+         "id": "214063473",
          "name": "Miso Chicken",
          "calories": 356,
          "serving": "4 oz"
         },
         {
-         "id": "214063359",
+         "id": "214063474",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063360",
+         "id": "214063475",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063361",
+         "id": "214063476",
          "name": "Parmesan Blue Cheese Crisp",
          "calories": 103,
          "serving": "1 oz"
         },
         {
-         "id": "214063362",
+         "id": "214063477",
          "name": "Pickled Shallots",
          "calories": 10,
          "serving": "1 serving"
         },
         {
-         "id": "214063363",
+         "id": "214063478",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063364",
+         "id": "214063479",
          "name": "Roasted Chickpeas",
          "calories": 26,
          "serving": "1 oz"
         },
         {
-         "id": "214063365",
+         "id": "214063480",
          "name": "Marinated Artichokes",
          "calories": 38,
          "serving": "3 oz"
         },
         {
-         "id": "214063366",
+         "id": "214063481",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063367",
+         "id": "214063482",
          "name": "Spiced Pepitas",
          "calories": 170,
          "serving": "1 oz"
         },
         {
-         "id": "214063368",
+         "id": "214063483",
          "name": "Sweet Potatoes",
          "calories": 0,
          "serving": "3 oz"
         },
         {
-         "id": "214063369",
+         "id": "214063484",
          "name": "Umami Bomb Tofu",
          "calories": 47,
          "serving": "3 oz"
@@ -3513,16 +2884,16 @@
        "station": "The Fryery",
        "items": [
         {
-         "id": "214063371",
-         "name": "Waffle Fries",
-         "calories": 257,
-         "serving": "1 serving"
+         "id": "214063486",
+         "name": "Buffalo Chicken Cheese Steak",
+         "calories": 440,
+         "serving": "1 sandwich"
         },
         {
-         "id": "214063372",
-         "name": "Fried Flounder Sandwich",
-         "calories": 306,
-         "serving": "1 sandwich"
+         "id": "214063487",
+         "name": "Steak Fries",
+         "calories": 168,
+         "serving": "1 4 oz"
         }
        ]
       },
@@ -3530,39 +2901,33 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214063375",
-         "name": "BBQ Mushroom Sandwich",
-         "calories": 149,
-         "serving": "6 oz"
+         "id": "214063489",
+         "name": "Chicken Vera Cruz",
+         "calories": 324,
+         "serving": "1 filet 6 ounces"
         },
         {
-         "id": "214063377",
-         "name": "Fresh Vegetable Medley",
-         "calories": 36,
+         "id": "214063491",
+         "name": "Lemon Roasted Potatoes",
+         "calories": 113,
+         "serving": "1 4 oz"
+        },
+        {
+         "id": "214063492",
+         "name": "Roasted Shrimp",
+         "calories": 37,
          "serving": "4 oz"
         },
         {
-         "id": "214261681",
-         "name": "Herb Baked Chicken",
-         "calories": 438,
-         "serving": "1 portions"
+         "id": "214063493",
+         "name": "Sugar Snap Peas w.Roasted Red Peppers",
+         "calories": 64,
+         "serving": "1 4 oz"
         },
         {
-         "id": "214261682",
-         "name": "Honey Glazed Salmon",
-         "calories": 229,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214261683",
-         "name": "Roasted Rosemary Potatoes",
-         "calories": 219,
-         "serving": "4 oz"
-        },
-        {
-         "id": "214063379",
-         "name": "Seasoned Brussel Sprouts",
-         "calories": 52,
+         "id": "214063494",
+         "name": "Carrot, Broccoli and Cauliflower Medley",
+         "calories": 40,
          "serving": "0.5 cups"
         }
        ]
@@ -3585,25 +2950,25 @@
        "station": "Breakfast Breads",
        "items": [
         {
-         "id": "214063782",
+         "id": "214064092",
          "name": "NY Style Cinnamon Rasin Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214063785",
+         "id": "214064094",
          "name": "NY Style Everything Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214063788",
+         "id": "214064096",
          "name": "NY Style Plain Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214063791",
+         "id": "214064098",
          "name": "NY Style Sesame Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
@@ -3614,13 +2979,13 @@
        "station": "Daily Breakfast",
        "items": [
         {
-         "id": "214063796",
+         "id": "214064102",
          "name": "Assorted Muffins",
          "calories": 191,
          "serving": "1 each"
         },
         {
-         "id": "214063799",
+         "id": "214064104",
          "name": "Hard Boiled Eggs",
          "calories": 54,
          "serving": "1 egg"
@@ -3631,115 +2996,115 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214063805",
+         "id": "214064109",
          "name": "Blackberries",
          "calories": 24,
          "serving": "2 oz"
         },
         {
-         "id": "214063808",
+         "id": "214064111",
          "name": "Blueberries",
          "calories": 32,
          "serving": "2 oz"
         },
         {
-         "id": "214063811",
+         "id": "214064113",
          "name": "Cottage Cheese",
          "calories": 4,
          "serving": "4 oz"
         },
         {
-         "id": "214063814",
+         "id": "214064116",
          "name": "Cantaloupe Melon",
          "calories": 19,
          "serving": "2 oz"
         },
         {
-         "id": "214063817",
+         "id": "214064118",
          "name": "Honeydew Melon",
          "calories": 20,
          "serving": "2 oz"
         },
         {
-         "id": "214063820",
+         "id": "214064121",
          "name": "Pineapple",
          "calories": 29,
          "serving": "2 oz"
         },
         {
-         "id": "214063822",
+         "id": "214064123",
          "name": "Grapefruit",
          "calories": 29,
          "serving": "2 oz"
         },
         {
-         "id": "214063825",
+         "id": "214064126",
          "name": "Grapes",
          "calories": 39,
          "serving": "2 oz"
         },
         {
-         "id": "214063828",
+         "id": "214064128",
          "name": "Greek Yogurt",
          "calories": 71,
          "serving": "4 oz"
         },
         {
-         "id": "214063834",
+         "id": "214064130",
          "name": "Raspberries",
          "calories": 29,
          "serving": "2 oz"
         },
         {
-         "id": "214063836",
+         "id": "214064133",
          "name": "Strawberries",
          "calories": 27,
          "serving": "3 oz"
         },
         {
-         "id": "214063839",
+         "id": "214064134",
          "name": "Strawberry Yogurt",
          "calories": 100,
          "serving": "4 oz"
         },
         {
-         "id": "214063842",
+         "id": "214064136",
          "name": "Vanilla Yogurt",
          "calories": 64,
          "serving": "4 oz"
         },
         {
-         "id": "214063845",
+         "id": "214064138",
          "name": "Assorted  Cereal",
          "calories": 308,
          "serving": "1 port"
         },
         {
-         "id": "214063848",
+         "id": "214064139",
          "name": "Chia Pudding",
          "calories": 601,
          "serving": "4 oz"
         },
         {
-         "id": "214063851",
+         "id": "214064141",
          "name": "Overnight Oats",
          "calories": 1127,
          "serving": "10 oz"
         },
         {
-         "id": "214063854",
+         "id": "214064144",
          "name": "Fresh Berries",
          "calories": 30,
          "serving": "1 ptn 2.3 oz"
         },
         {
-         "id": "214063856",
+         "id": "214064145",
          "name": "House Made Granola",
          "calories": 110,
          "serving": "1 oz"
         },
         {
-         "id": "214063860",
+         "id": "214064148",
          "name": "Organic Pumpkin Seed",
          "calories": 85,
          "serving": "1 oz"
@@ -3750,25 +3115,19 @@
        "station": "Heavenly Things",
        "items": [
         {
-         "id": "214063866",
+         "id": "214064152",
          "name": "Just Egg Available ( Egg Free )",
          "calories": 59,
          "serving": "4 oz"
         },
         {
-         "id": "214063870",
-         "name": "Eggs and Omelets",
-         "calories": 138,
-         "serving": "7 oz"
-        },
-        {
-         "id": "214063872",
+         "id": "214064154",
          "name": "Scrambled Eggs",
          "calories": 177,
          "serving": "1 4 oz"
         },
         {
-         "id": "214063875",
+         "id": "214064156",
          "name": "Scrambled Egg Whites",
          "calories": 17,
          "serving": "1 4 oz"
@@ -3779,7 +3138,7 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214063881",
+         "id": "214064160",
          "name": "Toppings available for Oatmeal",
          "calories": 222,
          "serving": "1 topping"
@@ -3790,19 +3149,19 @@
        "station": "Spreadables Bar",
        "items": [
         {
-         "id": "214063886",
+         "id": "214064164",
          "name": "Housemade Jam",
          "calories": 32,
          "serving": "2 oz"
         },
         {
-         "id": "214063888",
+         "id": "214064166",
          "name": "Whipped Butter",
          "calories": 407,
          "serving": "2 oz"
         },
         {
-         "id": "214063891",
+         "id": "214064168",
          "name": "Whipped Cream Cheese",
          "calories": 162,
          "serving": "2 oz"
@@ -3813,34 +3172,58 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214063896",
+         "id": "214064172",
          "name": "100% Natural Rolled Oatmeal",
          "calories": 88,
          "serving": "5 oz bowl"
         },
         {
-         "id": "214063898",
-         "name": "Breaded Cooked Chiicken Breast Patty",
-         "calories": 230,
-         "serving": "3.25 oz patty"
+         "id": "214064175",
+         "name": "Bacon & Egg Croissant",
+         "calories": 0,
+         "serving": "1 each"
         },
         {
-         "id": "214063901",
-         "name": "French Toast Sticks",
-         "calories": 274,
-         "serving": "4 stick"
+         "id": "214064178",
+         "name": "Quiche Florentine",
+         "calories": 2163,
+         "serving": "1 pie"
         },
         {
-         "id": "214063904",
-         "name": "Pork Sausage Patties",
-         "calories": 144,
-         "serving": "1 1.5 oz patty"
+         "id": "214064180",
+         "name": "Cheese Blintz with Berry Compote",
+         "calories": 210,
+         "serving": "1 serving"
         },
         {
-         "id": "214063906",
-         "name": "POT SHREDDED",
-         "calories": null,
-         "serving": "4 oz"
+         "id": "214064182",
+         "name": "Eggs and Omelets",
+         "calories": 351,
+         "serving": "7 oz"
+        },
+        {
+         "id": "214064184",
+         "name": "Spinach Feta Pastry",
+         "calories": 354,
+         "serving": "1 pastry 3.9 oz"
+        },
+        {
+         "id": "214064187",
+         "name": "Pork Sausage Link",
+         "calories": 121,
+         "serving": "2 links"
+        },
+        {
+         "id": "214064189",
+         "name": "Turkey Sausage Patties",
+         "calories": 89,
+         "serving": "1.5 ounce patty"
+        },
+        {
+         "id": "214064191",
+         "name": "Tater Tot Puffs",
+         "calories": 229,
+         "serving": "1 4 oz"
         }
        ]
       }
@@ -3853,25 +3236,25 @@
        "station": "Breakfast Breads",
        "items": [
         {
-         "id": "214064086",
+         "id": "214064208",
          "name": "NY Style Cinnamon Rasin Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214064087",
+         "id": "214064209",
          "name": "NY Style Everything Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214064088",
+         "id": "214064210",
          "name": "NY Style Plain Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
         },
         {
-         "id": "214064089",
+         "id": "214064211",
          "name": "NY Style Sesame Bagel",
          "calories": 280,
          "serving": "5 oz bagel"
@@ -3882,10 +3265,16 @@
        "station": "Daily Breakfast",
        "items": [
         {
-         "id": "214064093",
+         "id": "214064213",
          "name": "Assorted Muffins",
          "calories": 191,
          "serving": "1 each"
+        },
+        {
+         "id": "214064214",
+         "name": "Hard Boiled Eggs",
+         "calories": 54,
+         "serving": "1 egg"
         }
        ]
       },
@@ -3893,25 +3282,25 @@
        "station": "Desserts",
        "items": [
         {
-         "id": "214064097",
+         "id": "214064216",
          "name": "Chocolate Chip Cookie (Veg)",
          "calories": 236,
          "serving": "2 ozchoc chip cook"
         },
         {
-         "id": "214064099",
+         "id": "214064217",
          "name": "Fudge Brownie Cookie",
          "calories": 177,
          "serving": "1 cookie"
         },
         {
-         "id": "214064101",
+         "id": "214064218",
          "name": "Oatmeal Cranberry Cookie",
          "calories": 177,
          "serving": "1.5 oz cookie"
         },
         {
-         "id": "214064103",
+         "id": "214064219",
          "name": "Chewy Brownies",
          "calories": 486,
          "serving": "1 brownie"
@@ -3922,85 +3311,79 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214064107",
+         "id": "214064221",
          "name": "Assorted  Cereal",
          "calories": 308,
          "serving": "1 port"
         },
         {
-         "id": "214064108",
+         "id": "214064222",
          "name": "Chia Pudding",
          "calories": 601,
          "serving": "4 oz"
         },
         {
-         "id": "214064110",
+         "id": "214064223",
          "name": "Overnight Oats",
          "calories": 1127,
          "serving": "10 oz"
         },
         {
-         "id": "214064112",
+         "id": "214064224",
          "name": "Cottage Cheese",
          "calories": 122,
          "serving": "6 oz"
         },
         {
-         "id": "214064114",
+         "id": "214064225",
          "name": "Fresh Berries",
          "calories": 30,
          "serving": "1 ptn 2.3 oz"
         },
         {
-         "id": "214064115",
+         "id": "214064226",
          "name": "Celery Sticks",
          "calories": null,
          "serving": "1 serving"
         },
         {
-         "id": "214064117",
-         "name": "Hummus Bar",
-         "calories": 180,
-         "serving": "1 serving"
-        },
-        {
-         "id": "214064119",
+         "id": "214064227",
          "name": "House Made Granola",
          "calories": 110,
          "serving": "1 oz"
         },
         {
-         "id": "214064120",
+         "id": "214064228",
          "name": "Grilled Pita",
          "calories": 66,
          "serving": "4 oz"
         },
         {
-         "id": "214064122",
+         "id": "214064229",
          "name": "House Made Red Pepper Hummus",
          "calories": 111,
          "serving": "3 oz"
         },
         {
-         "id": "214064124",
+         "id": "214064230",
          "name": "House Made Hummus",
          "calories": 86,
          "serving": "3 oz"
         },
         {
-         "id": "214064125",
+         "id": "214064231",
          "name": "Shell Off Pumkin Seed",
          "calories": 153,
          "serving": "1 oz"
         },
         {
-         "id": "214064127",
+         "id": "214064232",
          "name": "Roasted Shelled Sunflower Seed",
          "calories": 85,
          "serving": "1 oz"
         },
         {
-         "id": "214064129",
+         "id": "214064233",
          "name": "Acai Berry Sorbet",
          "calories": 16,
          "serving": "1 oz"
@@ -4011,10 +3394,10 @@
        "station": "Heavenly Things",
        "items": [
         {
-         "id": "214064132",
-         "name": "Cheese Lasagna",
-         "calories": 198,
-         "serving": "1 6 oz"
+         "id": "214064235",
+         "name": "Just Egg Available ( Egg Free )",
+         "calories": 59,
+         "serving": "4 oz"
         }
        ]
       },
@@ -4022,13 +3405,13 @@
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214064137",
+         "id": "214064237",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214064140",
+         "id": "214064238",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -4039,61 +3422,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214064143",
+         "id": "214064240",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064146",
+         "id": "214064241",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214064147",
+         "id": "214064242",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064149",
+         "id": "214064243",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064151",
+         "id": "214064244",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064153",
+         "id": "214064245",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064155",
+         "id": "214064246",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064157",
+         "id": "214064247",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214064159",
+         "id": "214064248",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064161",
+         "id": "214064249",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -4104,115 +3487,115 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214064165",
+         "id": "214064251",
          "name": "Black Beans",
          "calories": 31,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064167",
+         "id": "214064252",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064169",
+         "id": "214064253",
          "name": "Roasted Brussels Sprouts",
          "calories": 348,
          "serving": "3 oz"
         },
         {
-         "id": "214064171",
+         "id": "214064254",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064173",
+         "id": "214064255",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064174",
+         "id": "214064256",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064176",
+         "id": "214064257",
          "name": "Lemon & Herb Quinoa",
          "calories": 456,
          "serving": "1 6 ounces"
         },
         {
-         "id": "214064177",
+         "id": "214064258",
          "name": "Miso Chicken",
          "calories": 356,
          "serving": "4 oz"
         },
         {
-         "id": "214064179",
+         "id": "214064259",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064181",
+         "id": "214064260",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064183",
+         "id": "214064261",
          "name": "Parmesan Blue Cheese Crisp",
          "calories": 103,
          "serving": "1 oz"
         },
         {
-         "id": "214064185",
+         "id": "214064262",
          "name": "Pickled Shallots",
          "calories": 10,
          "serving": "1 serving"
         },
         {
-         "id": "214064186",
+         "id": "214064263",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064188",
+         "id": "214064264",
          "name": "Roasted Chickpeas",
          "calories": 26,
          "serving": "1 oz"
         },
         {
-         "id": "214064190",
+         "id": "214064265",
          "name": "Marinated Artichokes",
          "calories": 38,
          "serving": "3 oz"
         },
         {
-         "id": "214064192",
+         "id": "214064266",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064193",
+         "id": "214064267",
          "name": "Spiced Pepitas",
          "calories": 170,
          "serving": "1 oz"
         },
         {
-         "id": "214064194",
+         "id": "214064268",
          "name": "Sweet Potatoes",
          "calories": 0,
          "serving": "3 oz"
         },
         {
-         "id": "214064195",
+         "id": "214064269",
          "name": "Umami Bomb Tofu",
          "calories": 47,
          "serving": "3 oz"
@@ -4223,27 +3606,10 @@
        "station": "Soup",
        "items": [
         {
-         "id": "214064197",
-         "name": "Minestrone Soup",
-         "calories": 49,
-         "serving": "8 oz cup"
-        }
-       ]
-      },
-      {
-       "station": "The Fryery",
-       "items": [
-        {
-         "id": "214064199",
-         "name": "Deluxe Burger & Hot Dog Grill",
-         "calories": 445,
-         "serving": "1 sandwiches"
-        },
-        {
-         "id": "214064200",
-         "name": "Grilled Chicken Breast",
-         "calories": 209,
-         "serving": "0.25 ouunce chicken"
+         "id": "214064271",
+         "name": "Tomato Soup",
+         "calories": 259,
+         "serving": "1 serving"
         }
        ]
       },
@@ -4251,34 +3617,52 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214064202",
-         "name": "Coconut Cilantro lime Chicken",
-         "calories": 270,
-         "serving": "6 oz"
-        },
-        {
-         "id": "214064203",
-         "name": "Brown Rice",
-         "calories": 126,
-         "serving": "4 oz"
-        },
-        {
-         "id": "214064204",
+         "id": "214064273",
          "name": "100% Natural Rolled Oatmeal",
          "calories": 88,
          "serving": "5 oz bowl"
         },
         {
-         "id": "214064205",
-         "name": "Charred Asparagus",
-         "calories": 52,
+         "id": "214064274",
+         "name": "Bacon & Egg Croissant",
+         "calories": 0,
+         "serving": "1 each"
+        },
+        {
+         "id": "214064275",
+         "name": "Cheese Blintz with Berry Compote",
+         "calories": 210,
          "serving": "1 serving"
         },
         {
-         "id": "214064206",
-         "name": "Basmati Rice and White Bean stuffed Pepp",
-         "calories": 215,
-         "serving": "2 pepper"
+         "id": "214064276",
+         "name": "Eggs and Omelets",
+         "calories": 351,
+         "serving": "7 oz"
+        },
+        {
+         "id": "214064277",
+         "name": "Spinach Feta Pastry",
+         "calories": 354,
+         "serving": "1 pastry 3.9 oz"
+        },
+        {
+         "id": "214064278",
+         "name": "Pork Sausage Link",
+         "calories": 121,
+         "serving": "2 links"
+        },
+        {
+         "id": "214064279",
+         "name": "Turkey Sausage Patties",
+         "calories": 89,
+         "serving": "1.5 ounce patty"
+        },
+        {
+         "id": "214064280",
+         "name": "Tater Tot Puffs",
+         "calories": 229,
+         "serving": "1 4 oz"
         }
        ]
       }
@@ -4288,36 +3672,30 @@
      "meal": "Dinner",
      "stations": [
       {
-       "station": "Action Station",
-       "items": [
-        {
-         "id": "214064321",
-         "name": "Made to order Pasta Bar ( Gluten Free )",
-         "calories": 833,
-         "serving": "1 each"
-        }
-       ]
-      },
-      {
        "station": "Desserts",
        "items": [
         {
-         "id": "214064323",
+         "id": "214064282",
          "name": "Fudge Brownie Cookie",
          "calories": 177,
          "serving": "1 cookie"
         },
         {
-         "id": "214064324",
+         "id": "214064283",
          "name": "Oatmeal Cranberry Cookie",
          "calories": 177,
          "serving": "1.5 oz cookie"
-        },
+        }
+       ]
+      },
+      {
+       "station": "Good Earth",
+       "items": [
         {
-         "id": "214064325",
-         "name": "Chewy Brownies",
-         "calories": 486,
-         "serving": "1 brownie"
+         "id": "214064285",
+         "name": "Cooked  to order Stir Fry",
+         "calories": 403,
+         "serving": "7 oz"
         }
        ]
       },
@@ -4325,15 +3703,15 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214064327",
+         "id": "214064287",
          "name": "Celery Sticks",
          "calories": null,
          "serving": "1 serving"
         },
         {
-         "id": "214064328",
-         "name": "House Made Red Pepper Hummus",
-         "calories": 111,
+         "id": "214064288",
+         "name": "House Made Hummus",
+         "calories": 86,
          "serving": "3 oz"
         }
        ]
@@ -4342,13 +3720,13 @@
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214064330",
+         "id": "214064290",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214064331",
+         "id": "214064291",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -4359,49 +3737,49 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214064333",
+         "id": "214064293",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064334",
+         "id": "214064294",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064335",
+         "id": "214064295",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064336",
+         "id": "214064296",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064337",
+         "id": "214064297",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064338",
+         "id": "214064298",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214064339",
+         "id": "214064299",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064340",
+         "id": "214064300",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -4412,61 +3790,49 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214064342",
-         "name": "Bleu Cheese",
-         "calories": 160,
-         "serving": "1.5 oz"
-        },
-        {
-         "id": "214064343",
+         "id": "214064302",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064344",
+         "id": "214064303",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064345",
+         "id": "214064304",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064346",
+         "id": "214064305",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064347",
+         "id": "214064306",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064348",
+         "id": "214064307",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064349",
-         "name": "Roasted Chickpeas",
-         "calories": 26,
-         "serving": "1 oz"
-        },
-        {
-         "id": "214064350",
+         "id": "214064308",
          "name": "Marinated Artichokes",
          "calories": 38,
          "serving": "3 oz"
         },
         {
-         "id": "214064351",
+         "id": "214064309",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
@@ -4477,7 +3843,7 @@
        "station": "Standards",
        "items": [
         {
-         "id": "214064353",
+         "id": "214064311",
          "name": "Assorted Hand Fruit",
          "calories": 60,
          "serving": "1 ptn"
@@ -4488,46 +3854,46 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214064355",
-         "name": "Barbeque Chicken",
-         "calories": 277,
-         "serving": "6.5 oz"
+         "id": "214064313",
+         "name": "Basmati Rice",
+         "calories": 408,
+         "serving": "4 oz"
         },
         {
-         "id": "214064356",
-         "name": "Broiled Tilapia",
-         "calories": 765,
-         "serving": "6 oz"
-        },
-        {
-         "id": "214064357",
-         "name": "Roasted Cauliflower",
-         "calories": 40,
-         "serving": "1 4 ounces"
-        },
-        {
-         "id": "214064358",
-         "name": "Mushroom Bean Bourguignon",
-         "calories": 176,
+         "id": "214064314",
+         "name": "CAJUN SHRIMP",
+         "calories": 49,
          "serving": "1 serving"
         },
         {
-         "id": "214064359",
-         "name": "Roasted Red Skin Potatoes",
-         "calories": 309,
-         "serving": "1 serving"
+         "id": "214064315",
+         "name": "Israeli Cous Cous",
+         "calories": 130,
+         "serving": "8 oz"
         },
         {
-         "id": "214064360",
-         "name": "Seasoned Zucchini & Summer Squash",
-         "calories": 17,
-         "serving": "0.5 cups"
+         "id": "214064316",
+         "name": "Parsley Egg Noodles",
+         "calories": 155,
+         "serving": "4 oz"
         },
         {
-         "id": "214064361",
-         "name": "Corn O'Brien",
-         "calories": 71,
-         "serving": "1 serving"
+         "id": "214064317",
+         "name": "Sabra Chicken",
+         "calories": 577,
+         "serving": "8 oz"
+        },
+        {
+         "id": "214064318",
+         "name": "Sauteed Zucchini with Red Peppers",
+         "calories": 58,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214064319",
+         "name": "Steamed Carrots",
+         "calories": 41,
+         "serving": "4 oz"
         }
        ]
       }
@@ -4554,13 +3920,48 @@
      "meal": "Breakfast",
      "stations": [
       {
+       "station": "Breakfast Breads",
+       "items": [
+        {
+         "id": "214063500",
+         "name": "NY Style Cinnamon Rasin Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        },
+        {
+         "id": "214063501",
+         "name": "NY Style Everything Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        },
+        {
+         "id": "214063502",
+         "name": "NY Style Plain Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        },
+        {
+         "id": "214063503",
+         "name": "NY Style Sesame Bagel",
+         "calories": 280,
+         "serving": "5 oz bagel"
+        }
+       ]
+      },
+      {
        "station": "Daily Breakfast",
        "items": [
         {
-         "id": "214063551",
+         "id": "214063505",
          "name": "Assorted Muffins",
          "calories": 191,
          "serving": "1 each"
+        },
+        {
+         "id": "214063506",
+         "name": "Hard Boiled Eggs",
+         "calories": 54,
+         "serving": "1 egg"
         }
        ]
       },
@@ -4568,85 +3969,85 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214063559",
+         "id": "214063508",
          "name": "Blueberries",
          "calories": 32,
          "serving": "2 oz"
         },
         {
-         "id": "214063562",
+         "id": "214063509",
          "name": "Cottage Cheese",
          "calories": 4,
          "serving": "4 oz"
         },
         {
-         "id": "214063564",
+         "id": "214063510",
          "name": "Cantaloupe Melon",
          "calories": 19,
          "serving": "2 oz"
         },
         {
-         "id": "214063566",
+         "id": "214063511",
          "name": "Honeydew Melon",
          "calories": 20,
          "serving": "2 oz"
         },
         {
-         "id": "214063568",
+         "id": "214063512",
          "name": "Pineapple",
          "calories": 29,
          "serving": "2 oz"
         },
         {
-         "id": "214063571",
+         "id": "214063513",
          "name": "Grapes",
          "calories": 39,
          "serving": "2 oz"
         },
         {
-         "id": "214063575",
+         "id": "214063514",
          "name": "Greek Yogurt",
          "calories": 71,
          "serving": "4 oz"
         },
         {
-         "id": "214063577",
+         "id": "214063515",
          "name": "ORANGE SLICES",
          "calories": 15,
          "serving": "1 serving"
         },
         {
-         "id": "214063579",
+         "id": "214063516",
          "name": "Strawberries",
          "calories": 27,
          "serving": "3 oz"
         },
         {
-         "id": "214063580",
+         "id": "214063517",
          "name": "Strawberry Yogurt",
          "calories": 100,
          "serving": "4 oz"
         },
         {
-         "id": "214063582",
+         "id": "214063518",
          "name": "Vanilla Yogurt",
          "calories": 64,
          "serving": "4 oz"
         },
         {
-         "id": "214063584",
+         "id": "214063519",
          "name": "Assorted  Cereal",
          "calories": 308,
          "serving": "1 port"
         },
         {
-         "id": "214063586",
+         "id": "214063520",
          "name": "Chia Pudding",
          "calories": 601,
          "serving": "4 oz"
         },
         {
-         "id": "214063588",
+         "id": "214063521",
          "name": "Overnight Oats",
          "calories": 1127,
          "serving": "10 oz"
@@ -4657,25 +4058,25 @@
        "station": "Heavenly Things",
        "items": [
         {
-         "id": "214063592",
+         "id": "214063523",
          "name": "Just Egg Available ( Egg Free )",
          "calories": 59,
          "serving": "4 oz"
         },
         {
-         "id": "214063594",
+         "id": "214063524",
          "name": "Eggs and Omelets",
          "calories": 138,
          "serving": "7 oz"
         },
         {
-         "id": "214063596",
+         "id": "214063525",
          "name": "Scrambled Eggs",
          "calories": 177,
          "serving": "1 4 oz"
         },
         {
-         "id": "214063598",
+         "id": "214063526",
          "name": "Scrambled Egg Whites",
          "calories": 17,
          "serving": "1 4 oz"
@@ -4683,10 +4084,39 @@
        ]
       },
       {
+       "station": "Spreadables Bar",
+       "items": [
+        {
+         "id": "214063528",
+         "name": "Housemade Jam",
+         "calories": 32,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063529",
+         "name": "Whipped Butter",
+         "calories": 407,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063530",
+         "name": "Whipped Cream Cheese",
+         "calories": 162,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063531",
+         "name": "SUNBUTTER",
+         "calories": 0,
+         "serving": "2 oz"
+        }
+       ]
+      },
+      {
        "station": "Standards",
        "items": [
         {
-         "id": "214063610",
+         "id": "214063533",
          "name": "Assorted Hand Fruit",
          "calories": 60,
          "serving": "1 ptn"
@@ -4694,34 +4124,51 @@
        ]
       },
       {
+       "station": "The Fryery",
+       "items": [
+        {
+         "id": "214063535",
+         "name": "Breakfast Sandwich",
+         "calories": 652,
+         "serving": "1 sandwich"
+        }
+       ]
+      },
+      {
        "station": "Traditions",
        "items": [
         {
-         "id": "214556817",
-         "name": "Breakfast Ham",
-         "calories": 91,
-         "serving": "1 3 oz"
-        },
-        {
-         "id": "214063626",
+         "id": "214063537",
          "name": "100% Natural Rolled Oatmeal",
          "calories": 88,
          "serving": "5 oz bowl"
         },
         {
-         "id": "214556822",
-         "name": "Lyonnaise Potatoes",
-         "calories": 95,
+         "id": "214063538",
+         "name": "Cheese Blintz with Berry Compote",
+         "calories": 210,
          "serving": "1 serving"
         },
         {
-         "id": "214556825",
+         "id": "214063539",
+         "name": "Hash Brown Triangle Patty",
+         "calories": 115,
+         "serving": "2 oz patty"
+        },
+        {
+         "id": "214063540",
+         "name": "Pork Sausage Link",
+         "calories": 121,
+         "serving": "2 links"
+        },
+        {
+         "id": "214063541",
          "name": "Tofu Scramble",
          "calories": 64,
          "serving": "1 serving"
         },
         {
-         "id": "214556827",
+         "id": "214063542",
          "name": "Turkey Sausage Patties",
          "calories": 89,
          "serving": "1.5 ounce patty"
@@ -4734,30 +4181,300 @@
      "meal": "Lunch",
      "stations": [
       {
-       "station": "Other",
+       "station": "Auggies Deli",
        "items": [
         {
-         "id": "214557019",
-         "name": "MEXICAN STREET FRIES",
-         "calories": 51,
-         "serving": "5 oz"
+         "id": "214063721",
+         "name": "House Made Hummus",
+         "calories": 57,
+         "serving": "1 2 oz"
         },
         {
-         "id": "214557024",
-         "name": "White Bean Soup",
-         "calories": 106,
-         "serving": "1 6 oz"
+         "id": "214063722",
+         "name": "Vegan Option : Falafel",
+         "calories": 53,
+         "serving": "1 4 ounces"
         }
        ]
       },
       {
-       "station": "Good Earth",
+       "station": "Auggies Deli Breads",
        "items": [
         {
-         "id": "214063639",
-         "name": "Cooked  to order Stir Fry",
-         "calories": 403,
-         "serving": "1 serving"
+         "id": "214063724",
+         "name": "Assorted Wraps",
+         "calories": 287,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063725",
+         "name": "Hoagie Roll",
+         "calories": 158,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063726",
+         "name": "Multigrain Bread",
+         "calories": 151,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063727",
+         "name": "Country Wheat Bread",
+         "calories": 226,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063729",
+         "name": "Country White Bread",
+         "calories": 38,
+         "serving": "2 oz"
+        }
+       ]
+      },
+      {
+       "station": "Auggies Deli Cheeses",
+       "items": [
+        {
+         "id": "214063733",
+         "name": "American Cheese",
+         "calories": 152,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063736",
+         "name": "Cheddar Cheese",
+         "calories": 167,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063738",
+         "name": "Fresh Mozzarella Cheese",
+         "calories": 210,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063740",
+         "name": "Pepper Jack Cheese",
+         "calories": 202,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063742",
+         "name": "Provolone Cheese",
+         "calories": 299,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063744",
+         "name": "Domestic Swiss Cheese",
+         "calories": 334,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063746",
+         "name": "Assorted Dairy Free Cheese",
+         "calories": 108,
+         "serving": "2 oz"
+        }
+       ]
+      },
+      {
+       "station": "Auggies Deli Condiments",
+       "items": [
+        {
+         "id": "214063750",
+         "name": "Brown Spicy Mustard",
+         "calories": 60,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063752",
+         "name": "Dijon Mustard",
+         "calories": 15,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063754",
+         "name": "Honey Mustard",
+         "calories": 301,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063756",
+         "name": "Hot Sauce",
+         "calories": 6,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063758",
+         "name": "Olive Oil",
+         "calories": 2977,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063760",
+         "name": "Pesto Sauce",
+         "calories": 8,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063762",
+         "name": "Red Wine Vinegar",
+         "calories": 11,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063764",
+         "name": "Yellow Mustard",
+         "calories": 0,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063766",
+         "name": "Vegan Option : Just Mayo",
+         "calories": 0,
+         "serving": "2 oz"
+        }
+       ]
+      },
+      {
+       "station": "Auggies Deli Meats / Proteins",
+       "items": [
+        {
+         "id": "214063770",
+         "name": "Grilled Chicken",
+         "calories": 88,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063772",
+         "name": "Domestic Ham",
+         "calories": 78,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063774",
+         "name": "Genoa Salami",
+         "calories": 222,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063776",
+         "name": "Turkey Breast",
+         "calories": 88,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063778",
+         "name": "Roasted Vegetables",
+         "calories": 57,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063779",
+         "name": "Chickpea Salad",
+         "calories": 248,
+         "serving": "1 sandwich"
+        }
+       ]
+      },
+      {
+       "station": "Auggies Deli Toppings",
+       "items": [
+        {
+         "id": "214063787",
+         "name": "Bacon",
+         "calories": 51,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063790",
+         "name": "Green Leaf Lettuce",
+         "calories": 2,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063793",
+         "name": "Hot Peppers",
+         "calories": 3,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063795",
+         "name": "Dill Pickles",
+         "calories": 5,
+         "serving": "1.5 oz"
+        },
+        {
+         "id": "214063797",
+         "name": "Sliced Red Onion",
+         "calories": 5,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063800",
+         "name": "Sweet Peppers",
+         "calories": 3,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063804",
+         "name": "Sliced Tomato",
+         "calories": 7,
+         "serving": "1.5 oz"
+        }
+       ]
+      },
+      {
+       "station": "Daily Breakfast",
+       "items": [
+        {
+         "id": "214063810",
+         "name": "Hard Boiled Eggs",
+         "calories": 54,
+         "serving": "1 egg"
+        }
+       ]
+      },
+      {
+       "station": "Desserts",
+       "items": [
+        {
+         "id": "214063816",
+         "name": "Chocolate Chip Cookie (Veg)",
+         "calories": 236,
+         "serving": "2 ozchoc chip cook"
+        },
+        {
+         "id": "214063819",
+         "name": "Fudge Brownie Cookie",
+         "calories": 177,
+         "serving": "1 cookie"
+        },
+        {
+         "id": "214063823",
+         "name": "Chocolate Soft Serve Ice Cream",
+         "calories": 514,
+         "serving": "5 oz"
+        },
+        {
+         "id": "214063826",
+         "name": "Vanilla Soft Serve Ice Cream",
+         "calories": 514,
+         "serving": "5 oz"
+        },
+        {
+         "id": "214063829",
+         "name": "Oatmeal Cranberry Cookie",
+         "calories": 177,
+         "serving": "1.5 oz cookie"
+        },
+        {
+         "id": "214063831",
+         "name": "Chewy Brownies",
+         "calories": 486,
+         "serving": "1 brownie"
         }
        ]
       },
@@ -4765,79 +4482,85 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214063641",
-         "name": "Sunflower Seeds",
-         "calories": 42,
-         "serving": "0.5 oz"
-        },
-        {
-         "id": "214063642",
+         "id": "214063837",
          "name": "Cottage Cheese",
          "calories": 4,
          "serving": "4 oz"
         },
         {
-         "id": "214063643",
+         "id": "214063841",
          "name": "Cantaloupe Melon",
          "calories": 19,
          "serving": "2 oz"
         },
         {
-         "id": "214063644",
+         "id": "214063844",
          "name": "Honeydew Melon",
          "calories": 20,
          "serving": "2 oz"
         },
         {
-         "id": "214063645",
+         "id": "214063847",
          "name": "Pineapple",
          "calories": 29,
          "serving": "2 oz"
         },
         {
-         "id": "214063646",
+         "id": "214063850",
          "name": "Greek Yogurt",
          "calories": 71,
          "serving": "4 oz"
         },
         {
-         "id": "214063647",
+         "id": "214063853",
          "name": "Strawberry Yogurt",
          "calories": 100,
          "serving": "4 oz"
         },
         {
-         "id": "214063648",
+         "id": "214063858",
          "name": "Vanilla Yogurt",
          "calories": 64,
          "serving": "4 oz"
         },
         {
-         "id": "214063649",
+         "id": "214063862",
+         "name": "Chia Pudding",
+         "calories": 601,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214063865",
+         "name": "Overnight Oats",
+         "calories": 1127,
+         "serving": "10 oz"
+        },
+        {
+         "id": "214063868",
          "name": "Oreo Topping",
          "calories": 136,
          "serving": "1 serving"
         },
         {
-         "id": "214063650",
+         "id": "214063873",
          "name": "Celery Sticks",
          "calories": null,
          "serving": "1 serving"
         },
         {
-         "id": "214063651",
+         "id": "214063876",
          "name": "Grilled Pita",
          "calories": 66,
          "serving": "4 oz"
         },
         {
-         "id": "214063652",
+         "id": "214063879",
          "name": "House Made Red Pepper Hummus",
          "calories": 111,
          "serving": "3 oz"
         },
         {
-         "id": "214063653",
+         "id": "214063882",
          "name": "House Made Hummus",
          "calories": 86,
          "serving": "3 oz"
@@ -4845,16 +4568,74 @@
        ]
       },
       {
+       "station": "Heavenly Things",
+       "items": [
+        {
+         "id": "214063887",
+         "name": "Pasta",
+         "calories": 197,
+         "serving": "1 4 0z"
+        },
+        {
+         "id": "214063890",
+         "name": "Eggs and Omelets",
+         "calories": 138,
+         "serving": "7 oz"
+        },
+        {
+         "id": "214063893",
+         "name": "Scrambled Eggs",
+         "calories": 177,
+         "serving": "1 4 oz"
+        },
+        {
+         "id": "214063899",
+         "name": "Scrambled Egg Whites",
+         "calories": 17,
+         "serving": "1 4 oz"
+        }
+       ]
+      },
+      {
+       "station": "Padre Pizza and Pasta",
+       "items": [
+        {
+         "id": "214063908",
+         "name": "Cheese Pizza",
+         "calories": 184,
+         "serving": "1 slice"
+        },
+        {
+         "id": "214063909",
+         "name": "Pepperoni Pizza",
+         "calories": 293,
+         "serving": "1 slice"
+        },
+        {
+         "id": "214063911",
+         "name": "Sausage Pizza",
+         "calories": 212,
+         "serving": "1 slice"
+        },
+        {
+         "id": "214063913",
+         "name": "Vegetable Pizza",
+         "calories": 221,
+         "serving": "1 slice"
+        }
+       ]
+      },
+      {
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214063662",
+         "id": "214063917",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214063663",
+         "id": "214063919",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -4865,61 +4646,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214063665",
+         "id": "214063924",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063666",
+         "id": "214063926",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214063667",
+         "id": "214063928",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063668",
+         "id": "214063930",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063669",
+         "id": "214063932",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063670",
+         "id": "214063934",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063671",
+         "id": "214063937",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214063672",
-         "name": "Lime Cilantro VInaigrette",
-         "calories": 26,
-         "serving": "3.5 oz"
-        },
-        {
-         "id": "214063673",
+         "id": "214063939",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214063674",
+         "id": "214063940",
+         "name": "Poppy Seed Vinaigrette",
+         "calories": 69,
+         "serving": "3.5 oz"
+        },
+        {
+         "id": "214063941",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -4930,111 +4711,117 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214063676",
+         "id": "214063943",
          "name": "Black Beans",
          "calories": 31,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063677",
+         "id": "214063944",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063678",
+         "id": "214063945",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063679",
+         "id": "214063946",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063680",
+         "id": "214063947",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063681",
+         "id": "214063948",
          "name": "Lemon & Herb Quinoa",
          "calories": 456,
          "serving": "1 6 ounces"
         },
         {
-         "id": "214063682",
+         "id": "214063949",
+         "name": "Miso Chicken",
+         "calories": 356,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214063950",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063683",
+         "id": "214063951",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063684",
+         "id": "214063953",
          "name": "Parmesan Blue Cheese Crisp",
          "calories": 103,
          "serving": "1 oz"
         },
         {
-         "id": "214063685",
+         "id": "214063955",
          "name": "Pickled Shallots",
          "calories": 10,
          "serving": "1 serving"
         },
         {
-         "id": "214063686",
+         "id": "214063957",
          "name": "Pumpkin Seeds",
          "calories": 153,
          "serving": "1 serving"
         },
         {
-         "id": "214063687",
+         "id": "214063959",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063688",
+         "id": "214063961",
          "name": "Roasted Chickpeas",
          "calories": 26,
          "serving": "1 oz"
         },
         {
-         "id": "214063689",
+         "id": "214063963",
          "name": "Marinated Artichokes",
          "calories": 38,
          "serving": "3 oz"
         },
         {
-         "id": "214063690",
+         "id": "214063965",
+         "name": "25 SB SESAME SEED",
+         "calories": null,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063967",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214063691",
+         "id": "214063969",
          "name": "Sweet Potatoes",
          "calories": 0,
          "serving": "3 oz"
         },
         {
-         "id": "214063692",
+         "id": "214063971",
          "name": "Umami Bomb Tofu",
          "calories": 47,
-         "serving": "3 oz"
-        },
-        {
-         "id": "214063693",
-         "name": "Blackened Chicken",
-         "calories": 518,
          "serving": "3 oz"
         }
        ]
@@ -5043,10 +4830,105 @@
        "station": "Soup",
        "items": [
         {
-         "id": "214557116",
-         "name": "Seafood Bisque",
-         "calories": 45,
-         "serving": "6 oz"
+         "id": "214063975",
+         "name": "Minestrone Soup",
+         "calories": 49,
+         "serving": "8 oz cup"
+        }
+       ]
+      },
+      {
+       "station": "Spitfire Cantina",
+       "items": [
+        {
+         "id": "214063979",
+         "name": "Corn Salsa",
+         "calories": 34,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063980",
+         "name": "Adobo Chicken",
+         "calories": 565,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063982",
+         "name": "Guacamole",
+         "calories": 5,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214063984",
+         "name": "Jalapeno Peppers",
+         "calories": 5,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214063986",
+         "name": "Cilantro Lime Rice",
+         "calories": 386,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063988",
+         "name": "Pico De Gallo",
+         "calories": 52,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063990",
+         "name": "Queso Cheese",
+         "calories": null,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063992",
+         "name": "Southwest Beans",
+         "calories": 35,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063994",
+         "name": "Cheddar Cheese",
+         "calories": 228,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063996",
+         "name": "Shredded Lettuce",
+         "calories": 2,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063998",
+         "name": "Black Olives",
+         "calories": 23,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214064000",
+         "name": "Spitfire Pork",
+         "calories": 34,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214064002",
+         "name": "Tortilla Chips",
+         "calories": 389,
+         "serving": "3 oz bowl"
+        },
+        {
+         "id": "214064004",
+         "name": "Chipolte Sour Cream",
+         "calories": 4832,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214064006",
+         "name": "SP SOUR CREAM",
+         "calories": 5052,
+         "serving": "1 oz"
         }
        ]
       },
@@ -5054,7 +4936,7 @@
        "station": "Standards",
        "items": [
         {
-         "id": "214557126",
+         "id": "214064011",
          "name": "Assorted Hand Fruit",
          "calories": 60,
          "serving": "1 ptn"
@@ -5065,10 +4947,87 @@
        "station": "The Fryery",
        "items": [
         {
-         "id": "214557131",
-         "name": "Barria Taco",
-         "calories": 443,
-         "serving": "1 8 oz"
+         "id": "214064016",
+         "name": "Available: Just Egg ( Egg Free)",
+         "calories": 59,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214064018",
+         "name": "Carmalized Onions",
+         "calories": 63,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214064020",
+         "name": "Steak Fries",
+         "calories": 168,
+         "serving": "1 4 oz"
+        },
+        {
+         "id": "214064021",
+         "name": "Cheesesteak Sandwich",
+         "calories": 267,
+         "serving": "1 steak"
+        },
+        {
+         "id": "214064023",
+         "name": "Chicken Cheesesteak",
+         "calories": 425,
+         "serving": "1 sandwich"
+        }
+       ]
+      },
+      {
+       "station": "Traditions",
+       "items": [
+        {
+         "id": "214064027",
+         "name": "100% Natural Rolled Oatmeal",
+         "calories": 88,
+         "serving": "5 oz bowl"
+        },
+        {
+         "id": "214064029",
+         "name": "Marinara Sauce",
+         "calories": 88,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214064032",
+         "name": "Plain Pasta",
+         "calories": 0,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214064035",
+         "name": "Cheese Blintz with Berry Compote",
+         "calories": 210,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214064037",
+         "name": "Hash Brown Triangle Patty",
+         "calories": 115,
+         "serving": "2 oz patty"
+        },
+        {
+         "id": "214064039",
+         "name": "Pork Sausage Link",
+         "calories": 121,
+         "serving": "2 links"
+        },
+        {
+         "id": "214064041",
+         "name": "Tofu Scramble",
+         "calories": 64,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214064043",
+         "name": "Turkey Sausage Patties",
+         "calories": 89,
+         "serving": "1.5 ounce patty"
         }
        ]
       }
@@ -5078,13 +5037,43 @@
      "meal": "Dinner",
      "stations": [
       {
-       "station": "Other",
+       "station": "Desserts",
        "items": [
         {
-         "id": "214557089",
-         "name": "Chicken Piccata",
-         "calories": 349,
+         "id": "214063730",
+         "name": "Fudge Brownie Cookie",
+         "calories": 177,
+         "serving": "1 cookie"
+        },
+        {
+         "id": "214063732",
+         "name": "Chocolate Soft Serve Ice Cream",
+         "calories": 514,
          "serving": "5 oz"
+        },
+        {
+         "id": "214063734",
+         "name": "Vanilla Soft Serve Ice Cream",
+         "calories": 514,
+         "serving": "5 oz"
+        },
+        {
+         "id": "214063735",
+         "name": "Oatmeal Cranberry Cookie",
+         "calories": 177,
+         "serving": "1.5 oz cookie"
+        },
+        {
+         "id": "214063737",
+         "name": "Chewy Brownies",
+         "calories": 486,
+         "serving": "1 brownie"
+        },
+        {
+         "id": "214063739",
+         "name": "Decorated Cake",
+         "calories": 306,
+         "serving": "1 serving"
         }
        ]
       },
@@ -5092,7 +5081,7 @@
        "station": "Good Earth",
        "items": [
         {
-         "id": "214467628",
+         "id": "214063743",
          "name": "Cooked  to order Stir Fry",
          "calories": 403,
          "serving": "7 oz"
@@ -5103,10 +5092,87 @@
        "station": "Grains for Life",
        "items": [
         {
-         "id": "214063970",
+         "id": "214063747",
          "name": "Sunflower Seeds",
          "calories": 42,
          "serving": "0.5 oz"
+        },
+        {
+         "id": "214063749",
+         "name": "Cottage Cheese",
+         "calories": 2,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063751",
+         "name": "CHOCOLATE SAUCE",
+         "calories": null,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063753",
+         "name": "CARAMEL SAUCE",
+         "calories": 89,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063755",
+         "name": "CHOCOLATE CHIP TOPPING",
+         "calories": 151,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063757",
+         "name": "Oreo Topping",
+         "calories": 136,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063759",
+         "name": "Celery Sticks",
+         "calories": null,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063761",
+         "name": "Grilled Pita",
+         "calories": 66,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214063763",
+         "name": "House Made Red Pepper Hummus",
+         "calories": 111,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063765",
+         "name": "House Made Hummus",
+         "calories": 86,
+         "serving": "3 oz"
+        }
+       ]
+      },
+      {
+       "station": "Heavenly Things",
+       "items": [
+        {
+         "id": "214063769",
+         "name": "Cheese Ravioli in Tomato Sauce",
+         "calories": 271,
+         "serving": "1 3 ravioli"
+        },
+        {
+         "id": "214063771",
+         "name": "Garlic Cheese Bread",
+         "calories": 265,
+         "serving": "2.8 oz"
+        },
+        {
+         "id": "214063773",
+         "name": "HALAL MEATBALLS",
+         "calories": 313,
+         "serving": "1 serving"
         }
        ]
       },
@@ -5114,13 +5180,13 @@
        "station": "Salad Bar Bases",
        "items": [
         {
-         "id": "214064005",
+         "id": "214063777",
          "name": "Little Leaf Romaine Lettuce",
          "calories": 13,
          "serving": "1 salad"
         },
         {
-         "id": "214064007",
+         "id": "214063781",
          "name": "Spring Mix Lettuce",
          "calories": 9,
          "serving": "1 serving"
@@ -5131,61 +5197,61 @@
        "station": "Salad Bar Dressings",
        "items": [
         {
-         "id": "214064010",
+         "id": "214063786",
          "name": "Asian Sesame Vinegrette",
          "calories": 23,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064012",
+         "id": "214063789",
          "name": "Balsamic Vinegar",
          "calories": null,
          "serving": "2 oz"
         },
         {
-         "id": "214064014",
+         "id": "214063792",
          "name": "Balsamic Vinaigrette",
          "calories": null,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064015",
+         "id": "214063798",
          "name": "Blue Cheese Dressing",
          "calories": 17,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064017",
+         "id": "214063801",
          "name": "French Catalina Dressing",
          "calories": 39,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064019",
+         "id": "214063803",
          "name": "Honey Mustard dressing",
          "calories": 75,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064022",
+         "id": "214063807",
          "name": "Italian Dressing",
          "calories": 29,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064024",
+         "id": "214063809",
          "name": "Olive Oil",
          "calories": 1,
          "serving": "2 oz"
         },
         {
-         "id": "214064026",
+         "id": "214063812",
          "name": "Poppy Seed Vinaigrette",
          "calories": 69,
          "serving": "3.5 oz"
         },
         {
-         "id": "214064028",
+         "id": "214063815",
          "name": "Red Wine Vinegar",
          "calories": 11,
          "serving": "2 oz"
@@ -5196,112 +5262,207 @@
        "station": "Salad Bar Toppings",
        "items": [
         {
-         "id": "214064031",
+         "id": "214063821",
          "name": "Black Beans",
          "calories": 31,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064033",
+         "id": "214063824",
          "name": "Bleu Cheese",
          "calories": 160,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064034",
+         "id": "214063827",
          "name": "Cherry Tomatoes",
          "calories": 0,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064036",
+         "id": "214063830",
          "name": "Cucumber",
          "calories": 6,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064038",
+         "id": "214063832",
          "name": "Hard Boiled Egg",
          "calories": 69,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064040",
+         "id": "214063835",
          "name": "Lemon & Herb Quinoa",
          "calories": 456,
          "serving": "1 6 ounces"
         },
         {
-         "id": "214064042",
+         "id": "214063838",
+         "name": "Miso Chicken",
+         "calories": 356,
+         "serving": "4 oz"
+        },
+        {
+         "id": "214063840",
          "name": "Mozzarella Cheese",
          "calories": 136,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064044",
+         "id": "214063843",
          "name": "Olives",
          "calories": 43,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064045",
+         "id": "214063846",
          "name": "Parmesan Blue Cheese Crisp",
          "calories": 103,
          "serving": "1 oz"
         },
         {
-         "id": "214064046",
+         "id": "214063849",
          "name": "Pickled Shallots",
          "calories": 10,
          "serving": "1 serving"
         },
         {
-         "id": "214064047",
+         "id": "214063852",
          "name": "Pumpkin Seeds",
          "calories": 153,
          "serving": "1 serving"
         },
         {
-         "id": "214064048",
+         "id": "214063855",
          "name": "Red Onion",
          "calories": 10,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064049",
+         "id": "214063857",
          "name": "Roasted Chickpeas",
          "calories": 26,
          "serving": "1 oz"
         },
         {
-         "id": "214064050",
+         "id": "214063859",
          "name": "Marinated Artichokes",
          "calories": 38,
          "serving": "3 oz"
         },
         {
-         "id": "214064051",
+         "id": "214063861",
          "name": "Shredded Carrots",
          "calories": 13,
          "serving": "1.5 oz"
         },
         {
-         "id": "214064052",
+         "id": "214063864",
          "name": "Sweet Potatoes",
          "calories": 0,
          "serving": "3 oz"
         },
         {
-         "id": "214064053",
+         "id": "214063867",
          "name": "Umami Bomb Tofu",
          "calories": 47,
          "serving": "3 oz"
+        }
+       ]
+      },
+      {
+       "station": "Spitfire Cantina",
+       "items": [
+        {
+         "id": "214063871",
+         "name": "Corn Salsa",
+         "calories": 34,
+         "serving": "1 serving"
         },
         {
-         "id": "214064054",
-         "name": "Blackened Chicken",
-         "calories": 518,
-         "serving": "3 oz"
+         "id": "214063874",
+         "name": "Adobo Chicken",
+         "calories": 565,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063877",
+         "name": "Guacamole",
+         "calories": 5,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214063880",
+         "name": "Jalapeno Peppers",
+         "calories": 5,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214063885",
+         "name": "Cilantro Lime Rice",
+         "calories": 386,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063889",
+         "name": "Pico De Gallo",
+         "calories": 52,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063892",
+         "name": "Queso Cheese",
+         "calories": null,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063895",
+         "name": "Southwest Beans",
+         "calories": 35,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063897",
+         "name": "Cheddar Cheese",
+         "calories": 228,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063900",
+         "name": "Shredded Lettuce",
+         "calories": 2,
+         "serving": "0.5 oz"
+        },
+        {
+         "id": "214063902",
+         "name": "Black Olives",
+         "calories": 23,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063905",
+         "name": "Spitfire Pork",
+         "calories": 34,
+         "serving": "2 oz"
+        },
+        {
+         "id": "214063907",
+         "name": "Tortilla Chips",
+         "calories": 389,
+         "serving": "3 oz bowl"
+        },
+        {
+         "id": "214063910",
+         "name": "Chipolte Sour Cream",
+         "calories": 4832,
+         "serving": "1 oz"
+        },
+        {
+         "id": "214063912",
+         "name": "SP SOUR CREAM",
+         "calories": 5052,
+         "serving": "1 oz"
         }
        ]
       },
@@ -5309,7 +5470,7 @@
        "station": "Standards",
        "items": [
         {
-         "id": "214557213",
+         "id": "214063916",
          "name": "Assorted Hand Fruit",
          "calories": 60,
          "serving": "1 ptn"
@@ -5320,10 +5481,16 @@
        "station": "The Fryery",
        "items": [
         {
-         "id": "214557221",
-         "name": "Waffle Fries",
-         "calories": 257,
-         "serving": "1 serving"
+         "id": "214063920",
+         "name": "Steak Fries",
+         "calories": 168,
+         "serving": "1 4 oz"
+        },
+        {
+         "id": "214063922",
+         "name": "Spicy Fried Chicken Sandwich",
+         "calories": 442,
+         "serving": "1 sandwich 6.5 ounce"
         }
        ]
       },
@@ -5331,46 +5498,52 @@
        "station": "Traditions",
        "items": [
         {
-         "id": "214557231",
-         "name": "Baby Bok Choy",
-         "calories": 29,
+         "id": "214063925",
+         "name": "Chicken Marsala",
+         "calories": 233,
+         "serving": "1 6 oz"
+        },
+        {
+         "id": "214063927",
+         "name": "Chickpea Curry",
+         "calories": 258,
+         "serving": "1 serving"
+        },
+        {
+         "id": "214063929",
+         "name": "Creamed Spinach",
+         "calories": 119,
          "serving": "3 oz"
         },
         {
-         "id": "214557236",
-         "name": "Basmati Rice",
-         "calories": 408,
+         "id": "214063931",
+         "name": "Marinara Sauce",
+         "calories": 88,
+         "serving": "3 oz"
+        },
+        {
+         "id": "214063933",
+         "name": "Plain Pasta",
+         "calories": 0,
          "serving": "4 oz"
         },
         {
-         "id": "214557241",
-         "name": "Blackened Cod",
-         "calories": 314,
-         "serving": "1 4 oz"
+         "id": "214063935",
+         "name": "Fresh Fruit Salad",
+         "calories": 46,
+         "serving": "4 oz"
         },
         {
-         "id": "214557250",
-         "name": "Grilled Rachel Sandwich",
-         "calories": 288,
-         "serving": "0.5 sandwich 4.5 oz"
+         "id": "214063936",
+         "name": "Roasted Fingerling Potatoes with Basil",
+         "calories": 143,
+         "serving": "1 4 ounce"
         },
         {
-         "id": "214557259",
-         "name": "Italian Vegetable Blend",
-         "calories": 50,
-         "serving": "1 4 oz"
-        },
-        {
-         "id": "214557265",
-         "name": "Shitake Mushrooms with Edamame",
-         "calories": 94,
-         "serving": "3 oz"
-        },
-        {
-         "id": "214557268",
-         "name": "Steamed Bok Choy & Baby Carrots",
-         "calories": 60,
-         "serving": "1 3 oz"
+         "id": "214063938",
+         "name": "Sauteed Yellow Squash",
+         "calories": 66,
+         "serving": "4 oz"
         }
        ]
       }
@@ -5392,15 +5565,9 @@
        "station": "Soup",
        "items": [
         {
-         "id": "214467735",
-         "name": "Fish Chowder",
-         "calories": 197,
-         "serving": "1 6 oz"
-        },
-        {
-         "id": "214467736",
-         "name": "Mediterranean Soup",
-         "calories": 44,
+         "id": "214467738",
+         "name": "Minestrone Soup",
+         "calories": 49,
          "serving": "8 oz"
         }
        ]
@@ -5423,133 +5590,133 @@
        "station": "Other",
        "items": [
         {
-         "id": "199541029",
+         "id": "199541037",
          "name": "Salmon Poke Bowl",
          "calories": 424,
          "serving": "1 bowl"
         },
         {
-         "id": "199541031",
+         "id": "199541042",
          "name": "Tuna Poke Bowl",
          "calories": 396,
          "serving": "1 bowl"
         },
         {
-         "id": "199541032",
+         "id": "199541047",
          "name": "Vegetarian Poke Bowl",
          "calories": 312,
          "serving": "1 bowl"
         },
         {
-         "id": "199541035",
+         "id": "199541055",
          "name": "Mega California Roll",
          "calories": 507,
          "serving": "1 each"
         },
         {
-         "id": "199541038",
+         "id": "199541059",
          "name": "Rainbow Roll",
          "calories": 333,
          "serving": "1 bowl"
         },
         {
-         "id": "199541041",
+         "id": "199541064",
          "name": "Nigiri Tuna Combo",
          "calories": 363,
          "serving": "1 bowl"
         },
         {
-         "id": "199541045",
+         "id": "199541069",
          "name": "Nigiri Salmon Combo",
          "calories": 401,
          "serving": "1 each"
         },
         {
-         "id": "199541048",
+         "id": "199541074",
          "name": "Nigiri Vegetarian Combo",
          "calories": 307,
          "serving": "1 bowl"
         },
         {
-         "id": "199541051",
+         "id": "199541078",
          "name": "California Roll",
          "calories": 333,
          "serving": "1 Roll"
         },
         {
-         "id": "199541056",
+         "id": "199541084",
          "name": "Vegetable Roll",
          "calories": null,
          "serving": null
         },
         {
-         "id": "199541061",
+         "id": "199541090",
          "name": "Spicy Tuna Roll",
          "calories": null,
          "serving": null
         },
         {
-         "id": "199541068",
+         "id": "199541094",
          "name": "Seaside Salmon Roll",
          "calories": null,
          "serving": null
         },
         {
-         "id": "199541071",
+         "id": "199541097",
          "name": "Shrimp Tempura Roll",
          "calories": null,
          "serving": null
         },
         {
-         "id": "199541080",
+         "id": "199541100",
          "name": "Philly Roll",
          "calories": null,
          "serving": null
         },
         {
-         "id": "199541087",
+         "id": "199541103",
          "name": "Sushi Burrito",
          "calories": 780,
          "serving": "1 serving"
         },
         {
-         "id": "213125533",
+         "id": "213125522",
          "name": "Teriyaki Chicken Bowl",
          "calories": 582,
          "serving": "1 bowl"
         },
         {
-         "id": "213125536",
+         "id": "213125532",
          "name": "Spicy Chicken Teriyaki Bowl",
          "calories": 788,
          "serving": "1 bowl"
         },
         {
-         "id": "213125537",
+         "id": "213125534",
          "name": "Dumpling Bowl",
          "calories": 564,
          "serving": "1 bowl"
         },
         {
-         "id": "213125540",
+         "id": "213125535",
          "name": "Tofu Bowl",
          "calories": null,
          "serving": null
         },
         {
-         "id": "213125542",
+         "id": "213125538",
          "name": "Bento Box",
          "calories": 650,
          "serving": "1 serving"
         },
         {
-         "id": "213125543",
+         "id": "213125539",
          "name": "Chicken Udon Noodle",
          "calories": 314,
          "serving": "1 bowl"
         },
         {
-         "id": "213125544",
+         "id": "213125541",
          "name": "Vegetable Udon Noodle",
          "calories": 371,
          "serving": "1 bowl"
